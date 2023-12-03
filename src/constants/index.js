@@ -18,10 +18,16 @@ import {
   meta,
   starbucks,
   freelance,
+  medianet,
+  cni,
+  itbafa,
   tesla,
   shopify,
   carrent,
   jobit,
+  itbafaScreenshot,
+  dgtecScreenshot,
+  estateably,
   tripguide,
   threejs,
   database,
@@ -119,57 +125,42 @@ const technologies = [
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
+    title: "Engineer Internship",
+    company_name: "Medianet",
+    icon: medianet,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "June 2023 - August 2023",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed a comprehensive ERP platform for managing human resources, projects, and tasks.",
+      "Implemented features include employee tracking, project management, and customizable dashboards.",
+      "Ensured seamless integration with Odoo for efficient data synchronization.",
+      "Provided a centralized solution to optimize resource and project management",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
+    title: "Company Immersion Internship",
+    company_name: "IT-BAFA",
+    icon: itbafa,
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "July 2022 - October 2022",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Designed and developed an advanced online platform dedicated to the sale of computer storage products.",
+      "Established a seamless connection among clients, resellers, and sellers in the computer storage domain.",
+      "Implemented features to simplify the purchasing process and enhance collaboration.",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
+    title: "End-of-Studies Internship",
+    company_name: "Centre National de l'informatique (CNI)",
+    icon: cni,
     iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    date: "February 2021 - July 2021",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Designed and developed an online learning platform.",
+      "Provide courses dedicated government officials and the general public.",
+      "Integrated features for an enriching learning experience.",
     ],
-  },
-  {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
+  }
 ];
 
 const testimonials = [
@@ -201,51 +192,55 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "DGTEC",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Web-based platform for NAS and SAN server sales with robust search and filtering, a seamless shopping cart feature, personalized user space.",
     tags: [
       {
-        name: "react",
+        name: "Laravel",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "MySQL",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "Javascript",
         color: "pink-text-gradient",
       },
+      {
+        name: "Jquery",
+        color: "red-text-gradient",
+      },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/",
+    image: dgtecScreenshot,
+    preview_link: "http://dgtec2.digitalworld.tn",
   },
   {
-    name: "Job IT",
+    name: "Startup Showcase Website",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "Web application showcasing a startup, its services and carreer opportunities, built on WordPress with custom JavaScript and CSS.",
     tags: [
       {
-        name: "react",
+        name: "Wordpress",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
+        name: "Javascript",
         color: "green-text-gradient",
       },
       {
-        name: "scss",
+        name: "css",
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
-    source_code_link: "https://github.com/",
+    image: itbafaScreenshot,
+    preview_link: "https://itbafa.com",
   },
   {
-    name: "Trip Guide",
+    name: "Estateably",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "A comprehensive platform for professionals to digitize their estate administration practice.",
     tags: [
       {
         name: "nextjs",
@@ -260,8 +255,8 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
+    image: estateably,
+    preview_link: "https://www.estateably.com",
   },
 ];
 
