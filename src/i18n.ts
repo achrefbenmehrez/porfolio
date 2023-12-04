@@ -4,7 +4,7 @@ import LanguageDetector from "i18next-browser-languagedetector";
 import { initReactI18next } from "react-i18next";
 import XHR from "i18next-http-backend";
 
-const fallbackLanguage = "en";
+/* const fallbackLanguage = "en";
 
 const projectToken = import.meta.env.VITE_APP_SIMPLELOCALIZE_PROJECT_TOKEN;
 const apiKey = import.meta.env.VITE_APP_SIMPLELOCALIZE_API_KEY;
@@ -16,14 +16,14 @@ const environment =
 
 const loadPath = `${cdnBaseUrl}/${projectToken}/${environment}/{{lng}}`;
 const endpoint = `https://api.simplelocalize.io/api/v1/translations?importOptions=REPLACE_TRANSLATION_IF_FOUND`;
-const missingKeysPushInterval = 10_000; // 10 seconds
+const missingKeysPushInterval = 10_000; // 10 seconds */
 
 const options = {
   order: ["querystring", "navigator"],
   lookupQuerystring: "lng",
 };
 
-let missingKeysRequests: any[] = [];
+/* let missingKeysRequests: any[] = [];
 
 const missingKeyHandler = (
   languages: readonly string[],
@@ -63,18 +63,17 @@ const pushMissingKeys = () => {
 };
 
 // @refresh reset
-setInterval(() => pushMissingKeys(), missingKeysPushInterval);
+setInterval(() => pushMissingKeys(), missingKeysPushInterval); */
 
 i18n
-  .use(XHR) // <---- add this
+  .use(XHR)
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
-    // lng: 'en' // <--- turn off for detection to work
     detection: options,
     fallbackLng: "en",
     backend: {
-      loadPath: loadPath,
+      loadPath: "../locales/{{lng}}.json",
     },
     supportedLngs: ["de", "en", "es", "fr"],
     interpolation: {

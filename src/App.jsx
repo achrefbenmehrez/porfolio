@@ -11,14 +11,15 @@ import {
   Works,
   StarsCanvas,
 } from "./components";
-import "./i18n";
 import "/node_modules/flag-icons/css/flag-icons.min.css";
 import { PropagateLoader } from "react-spinners";
 import { Suspense } from "react";
+import { Toaster } from "react-hot-toast";
 
 const App = () => {
   return (
     <Suspense fallback={<PropagateLoader />}>
+      <Toaster />
       <BrowserRouter>
         <div className="relative z-0 bg-primary">
           <div className="bg-hero-pattern bg-cover bg-no-repeat bg-center">

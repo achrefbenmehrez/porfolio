@@ -5,7 +5,8 @@ import { styles } from "../styles";
 import { navLinks } from "../constants";
 import { logo, menu, close } from "../assets";
 
-import cvFile from "../assets/Achref_Ben_Mehrez_CV_EN.pdf";
+import cvFileEN from "../assets/Achref_Ben_Mehrez_CV_EN.pdf";
+import cvFileFR from "../assets/Achref_Ben_Mehrez_CV_FR.pdf";
 import cvIcon from "../assets/cv.png";
 import { useTranslation } from "react-i18next";
 
@@ -60,9 +61,14 @@ const Navbar = () => {
   const handleDownloadCV = (e) => {
     e.preventDefault();
 
+    let path = cvFileEN;
+    if (i18n.language === "fr") {
+      path = cvFileFR;
+    }
+
     const link = document.createElement("a");
-    link.href = cvFile;
-    link.download = "Achref_Ben_Mehrez_CV.pdf";
+    link.href = path;
+    link.download = `Achref_Ben_Mehrez_CV.${i18n.language}.pdf`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -120,7 +126,7 @@ const Navbar = () => {
               } hover:text-white text-[18px] font-medium cursor-pointer`}
               onClick={() => setActive(nav.title)}
             >
-              <a href={`#${nav.id}`}>{nav.title}</a>
+              <a href={`#${nav.id}`}>{t(`navbar.${nav.id}`)}</a>
             </li>
           ))}
           <li>
@@ -136,7 +142,7 @@ const Navbar = () => {
               />
             </button>
           </li>
-          {/* <button
+          <button
             id={LANGUAGE_SELECTOR_ID}
             onClick={() => setIsOpen(!isOpen)}
             type="button"
@@ -160,9 +166,9 @@ const Navbar = () => {
                 clipRule="evenodd"
               />
             </svg>
-          </button> */}
+          </button>
         </ul>
-        {/* {isOpen && (
+        {isOpen && (
           <div
             className="origin-top-right absolute mt-2 w-44 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5"
             style={{
@@ -193,7 +199,7 @@ const Navbar = () => {
               ))}
             </div>
           </div>
-        )} */}
+        )}
 
         <div className="sm:hidden flex flex-1 justify-end items-center">
           <img
@@ -220,7 +226,7 @@ const Navbar = () => {
                     setActive(nav.title);
                   }}
                 >
-                  <a href={`#${nav.id}`}>{t(nav.title)}</a>
+                  <a href={`#${nav.id}`}>{t(nav.id)}</a>
                 </li>
               ))}
               <li>
