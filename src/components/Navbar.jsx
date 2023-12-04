@@ -136,7 +136,7 @@ const Navbar = () => {
               />
             </button>
           </li>
-          <button
+          {/* <button
             id={LANGUAGE_SELECTOR_ID}
             onClick={() => setIsOpen(!isOpen)}
             type="button"
@@ -160,9 +160,9 @@ const Navbar = () => {
                 clipRule="evenodd"
               />
             </svg>
-          </button>
+          </button> */}
         </ul>
-        {isOpen && (
+        {/* {isOpen && (
           <div
             className="origin-top-right absolute mt-2 w-44 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5"
             style={{
@@ -193,7 +193,7 @@ const Navbar = () => {
               ))}
             </div>
           </div>
-        )}
+        )} */}
 
         <div className="sm:hidden flex flex-1 justify-end items-center">
           <img
