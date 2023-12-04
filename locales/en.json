@@ -33,7 +33,6 @@
           {
             "title": "Engineer Internship",
             "company_name": "Medianet",
-            "icon": "https://porfolio-achref.vercel.app/assets/medianet-825413bb.png",
             "date": "June 2023 - August 2023",
             "points": [
               "Developed a comprehensive ERP platform for managing human resources, projects, and tasks.",
@@ -45,7 +44,6 @@
           {
             "title": "Company Immersion Internship",
             "company_name": "IT-BAFA",
-            "icon": "https://porfolio-achref.vercel.app/assets/itbafa-c79d4692.png",
             "date": "July 2022 - October 2022",
             "points": [
               "Designed and developed an advanced online platform dedicated to the sale of computer storage products.",
@@ -56,7 +54,6 @@
           {
             "title": "End-of-Studies Internship",
             "company_name": "Centre National de l'informatique (CNI)",
-            "icon": "https://porfolio-achref.vercel.app/assets/cni-cf4d1cc3.png",
             "date": "February 2021 - July 2021",
             "points": [
               "Designed and developed an online learning platform.",

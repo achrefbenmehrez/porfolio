@@ -12,7 +12,7 @@ import { experiences } from "../constants";
 import { textVariant } from "../utils/motion";
 import { styles } from "../styles";
 
-const ExperienceCard = ({ experience, t }) => {
+const ExperienceCard = ({ experience, icon, iconBg, t }) => {
   const { title, points, date } = experience;
 
   return (
@@ -23,11 +23,11 @@ const ExperienceCard = ({ experience, t }) => {
       }}
       contentArrowStyle={{ borderRight: "7px solid  #232631" }}
       date={t(date)}
-      iconStyle={{ background: experience.iconBg }}
+      iconStyle={{ background: iconBg }}
       icon={
         <div className="flex justify-center items-center w-full h-full">
           <img
-            src={experience.icon}
+            src={icon}
             alt={experience.company_name}
             className="w-[60%] h-[60%] object-contain"
           />
@@ -60,7 +60,8 @@ const ExperienceCard = ({ experience, t }) => {
 
 const Experience = () => {
   const { t } = useTranslation();
-  const experiences = t("work.experiences", { returnObjects: true });
+  const allExperiences = experiences;
+  const translatedExperiences = t("work.experiences", { returnObjects: true });
 
   return (
     <>
@@ -75,10 +76,12 @@ const Experience = () => {
 
       <div className="mt-20 flex flex-col">
         <VerticalTimeline>
-          {experiences.map((experience, index) => (
+          {translatedExperiences.map((experience, index) => (
             <ExperienceCard
               key={`experience-${index}`}
               experience={experience}
+              icon={allExperiences[index].icon}
+              iconBg={allExperiences[index].iconBg}
               t={t}
             />
           ))}
