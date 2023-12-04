@@ -246,16 +246,24 @@ const projects = [
       "A comprehensive platform for professionals to digitize their estate administration practice.",
     tags: [
       {
-        name: "nextjs",
+        name: "Webflow",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "Js",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "Jquery",
         color: "pink-text-gradient",
+      },
+      {
+        name: "NodeJS",
+        color: "yellow-text-gradient",
+      },
+      {
+        name: "Stripe",
+        color: "yellow-text-gradient",
       },
     ],
     image: estateably,
