@@ -3,14 +3,6 @@ import {
   backend,
   web,
   javascript,
-  php,
-  jquery,
-  java,
-  python,
-  angularjs,
-  laravel,
-  springboot,
-  mysql,
   typescript,
   html,
   css,
@@ -19,10 +11,6 @@ import {
   tailwind,
   nodejs,
   mongodb,
-  django,
-  flask,
-  firebase,
-  wordpress,
   git,
   figma,
   docker,
@@ -35,24 +23,31 @@ import {
   estateably,
   threejs,
   database,
-  cloud
+  cloud,
+  jquery,
+  php,
+  java,
+  python,
+  laravel,
+  angularjs,
+  springboot
 } from "../assets";
 
 export const navLinks = [
   {
-    id: "About",
+    id: "about",
     title: "About",
   },
   {
-    id: "Work",
+    id: "work",
     title: "Work",
   },
   {
-    id: "Projects",
+    id: "projects",
     title: "Projects",
   },
   {
-    id: "Contact",
+    id: "contact",
     title: "Contact",
   },
 ];
@@ -78,20 +73,8 @@ const services = [
 
 const technologies = [
   {
-    name: "Html 5",
-    icon: html,
-  },
-  {
-    name: "Css 3",
-    icon: css,
-  },
-  {
     name: "JavaScript",
     icon: javascript,
-  },
-  {
-    name: "Jquery",
-    icon: jquery,
   },
   {
     name: "PHP",
@@ -104,6 +87,10 @@ const technologies = [
   {
     name: "Python",
     icon: python,
+  },
+  {
+    name: "Jquery",
+    icon: jquery,
   },
   {
     name: "React JS",
@@ -126,28 +113,8 @@ const technologies = [
     icon: springboot,
   },
   {
-    name: "Django",
-    icon: django,
-  },
-  {
-    name: "Flask",
-    icon: flask,
-  },
-  {
-    name: "Firebase",
-    icon: firebase,
-  },
-  {
-    name: "Wordpress",
-    icon: wordpress,
-  },
-  {
     name: "MongoDB",
     icon: mongodb,
-  },
-  {
-    name: "MySQL",
-    icon: mysql,
   },
   {
     name: "git",
@@ -156,7 +123,7 @@ const technologies = [
   {
     name: "docker",
     icon: docker,
-  },
+  }
 ];
 
 const experiences = [
