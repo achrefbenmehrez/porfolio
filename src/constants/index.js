@@ -1,9 +1,16 @@
+import { t } from "i18next";
 import {
-  mobile,
   backend,
-  creator,
   web,
   javascript,
+  php,
+  jquery,
+  java,
+  python,
+  angularjs,
+  laravel,
+  springboot,
+  mysql,
   typescript,
   html,
   css,
@@ -12,23 +19,20 @@ import {
   tailwind,
   nodejs,
   mongodb,
+  django,
+  flask,
+  firebase,
+  wordpress,
   git,
   figma,
   docker,
-  meta,
-  starbucks,
   freelance,
   medianet,
   cni,
   itbafa,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
   itbafaScreenshot,
   dgtecScreenshot,
   estateably,
-  tripguide,
   threejs,
   database,
   cloud
@@ -36,15 +40,19 @@ import {
 
 export const navLinks = [
   {
-    id: "about",
+    id: "About",
     title: "About",
   },
   {
-    id: "work",
+    id: "Work",
     title: "Work",
   },
   {
-    id: "contact",
+    id: "Projects",
+    title: "Projects",
+  },
+  {
+    id: "Contact",
     title: "Contact",
   },
 ];
@@ -70,11 +78,11 @@ const services = [
 
 const technologies = [
   {
-    name: "HTML 5",
+    name: "Html 5",
     icon: html,
   },
   {
-    name: "CSS 3",
+    name: "Css 3",
     icon: css,
   },
   {
@@ -82,40 +90,68 @@ const technologies = [
     icon: javascript,
   },
   {
-    name: "TypeScript",
-    icon: typescript,
+    name: "Jquery",
+    icon: jquery,
+  },
+  {
+    name: "PHP",
+    icon: php,
+  },
+  {
+    name: "Java",
+    icon: java,
+  },
+  {
+    name: "Python",
+    icon: python,
   },
   {
     name: "React JS",
     icon: reactjs,
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
+    name: "Angular JS",
+    icon: angularjs,
   },
   {
-    name: "Tailwind CSS",
-    icon: tailwind,
+    name: "Laravel",
+    icon: laravel,
   },
   {
     name: "Node JS",
     icon: nodejs,
   },
   {
+    name: "Spring boot",
+    icon: springboot,
+  },
+  {
+    name: "Django",
+    icon: django,
+  },
+  {
+    name: "Flask",
+    icon: flask,
+  },
+  {
+    name: "Firebase",
+    icon: firebase,
+  },
+  {
+    name: "Wordpress",
+    icon: wordpress,
+  },
+  {
     name: "MongoDB",
     icon: mongodb,
   },
   {
-    name: "Three JS",
-    icon: threejs,
+    name: "MySQL",
+    icon: mysql,
   },
   {
     name: "git",
     icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
   },
   {
     name: "docker",
@@ -194,7 +230,7 @@ const projects = [
   {
     name: "DGTEC",
     description:
-      "Web-based platform for NAS and SAN server sales with robust search and filtering, a seamless shopping cart feature, personalized user space.",
+      "Web-based platform for NAS and SAN server sales with robust search and filtering, a seamless shopping cart and order features, personalized Customer Area.",
     tags: [
       {
         name: "Laravel",

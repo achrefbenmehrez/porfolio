@@ -22,6 +22,18 @@ import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
+import php from "./tech/php.png";
+import jquery from "./tech/jquery.png";
+import java from "./tech/java.png";
+import python from "./tech/python.png";
+import angularjs from "./tech/angularjs.png";
+import laravel from "./tech/laravel.png";
+import springboot from "./tech/springboot.png";
+import mysql from "./tech/mysql.png";
+import django from "./tech/django.png";
+import flask from "./tech/flask.png";
+import firebase from "./tech/firebase.png";
+import wordpress from "./tech/wordpress.png";
 
 import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
@@ -54,11 +66,23 @@ export {
   docker,
   figma,
   git,
+  django,
+  flask,
+  firebase,
+  wordpress,
   html,
   javascript,
+  php,
+  jquery,
+  java,
+  python,
+  angularjs,
   mongodb,
   nodejs,
   reactjs,
+  laravel,
+  springboot,
+  mysql,
   redux,
   tailwind,
   typescript,
