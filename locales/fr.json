@@ -33,7 +33,6 @@
         {
           "title": "Stage d'ingénieur",
           "company_name": "Medianet",
-          "icon": "https://porfolio-achref.vercel.app/assets/medianet-825413bb.png",
           "date": "Juin 2023 - Août 2023",
           "points": [
             "Développement d'une plateforme ERP complète pour la gestion des ressources humaines, des projets et des tâches.",
@@ -45,7 +44,6 @@
         {
           "title": "Stage en immersion en entreprise",
           "company_name": "IT-BAFA",
-          "icon": "https://porfolio-achref.vercel.app/assets/itbafa-c79d4692.png",
           "date": "Juillet 2022 - Octobre 2022",
           "points": [
             "Conception et développement d'une plateforme en ligne avancée dédiée à la vente de produits de stockage informatique.",
@@ -56,7 +54,6 @@
         {
           "title": "Stage de fin d'études",
           "company_name": "Centre National de l'informatique (CNI)",
-          "icon": "https://porfolio-achref.vercel.app/assets/cni-cf4d1cc3.png",
           "date": "Février 2021 - Juillet 2021",
           "points": [
             "Conception et développement d'une plateforme d'apprentissage en ligne.",
