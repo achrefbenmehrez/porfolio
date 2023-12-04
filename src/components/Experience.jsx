@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import {
   VerticalTimeline,
   VerticalTimelineElement,
@@ -7,13 +7,14 @@ import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next"; // Import the useTranslation hook
 
 import "react-vertical-timeline-component/style.min.css";
-
-import { styles } from "../styles";
-import { experiences } from "../constants";
 import { SectionWrapper } from "../hoc";
+import { experiences } from "../constants";
 import { textVariant } from "../utils/motion";
+import { styles } from "../styles";
 
 const ExperienceCard = ({ experience, t }) => {
+  const { title, points, date } = experience;
+
   return (
     <VerticalTimelineElement
       contentStyle={{
@@ -21,7 +22,7 @@ const ExperienceCard = ({ experience, t }) => {
         color: "#fff",
       }}
       contentArrowStyle={{ borderRight: "7px solid  #232631" }}
-      date={experience.date}
+      date={t(date)}
       iconStyle={{ background: experience.iconBg }}
       icon={
         <div className="flex justify-center items-center w-full h-full">
@@ -34,9 +35,7 @@ const ExperienceCard = ({ experience, t }) => {
       }
     >
       <div>
-        <h3 className="text-white text-[24px] font-bold">
-          {t(experience.title)}
-        </h3>
+        <h3 className="text-white text-[24px] font-bold">{t(title)}</h3>
         <p
           className="text-secondary text-[16px] font-semibold"
           style={{ margin: 0 }}
@@ -46,9 +45,9 @@ const ExperienceCard = ({ experience, t }) => {
       </div>
 
       <ul className="mt-5 list-disc ml-5 space-y-2">
-        {experience.points.map((point, index) => (
+        {points.map((point, pointIndex) => (
           <li
-            key={`experience-point-${index}`}
+            key={`experience-point-${pointIndex}`}
             className="text-white-100 text-[14px] pl-1 tracking-wider"
           >
             {t(point)}
@@ -60,7 +59,8 @@ const ExperienceCard = ({ experience, t }) => {
 };
 
 const Experience = () => {
-  const { t } = useTranslation(); // Use the useTranslation hook here
+  const { t } = useTranslation();
+  const experiences = t("work.experiences", { returnObjects: true });
 
   return (
     <>
@@ -79,7 +79,7 @@ const Experience = () => {
             <ExperienceCard
               key={`experience-${index}`}
               experience={experience}
-              t={t} // Pass the translation function to the ExperienceCard
+              t={t}
             />
           ))}
         </VerticalTimeline>
