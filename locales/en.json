@@ -27,43 +27,58 @@
         ]
     },
     "work": {
-      "introduction": "What I have done so far",
-      "overview": "Work Experience."
-    },
-    "experiences": [
-      {
-        "Engineer Internship": "Engineer Internship",
-        "date": "June 2023 - August 2023",
-        "points": [
-          "Developed a comprehensive ERP platform for managing human resources, projects, and tasks.",
-          "Implemented features include employee tracking, project management, and customizable dashboards.",
-          "Ensured seamless integration with Odoo for efficient data synchronization.",
-          "Provided a centralized solution to optimize resource and project management."
+        "introduction": "What I have done so far",
+        "overview": "Work Experience.",
+        "experiences": [
+          {
+            "title": "Engineer Internship",
+            "company_name": "Medianet",
+            "icon": "https://porfolio-achref.vercel.app/assets/medianet-825413bb.png",
+            "date": "June 2023 - August 2023",
+            "points": [
+              "Developed a comprehensive ERP platform for managing human resources, projects, and tasks.",
+              "Implemented features include employee tracking, project management, and customizable dashboards.",
+              "Ensured seamless integration with Odoo for efficient data synchronization.",
+              "Provided a centralized solution to optimize resource and project management."
+            ]
+          },
+          {
+            "title": "Company Immersion Internship",
+            "company_name": "IT-BAFA",
+            "icon": "https://porfolio-achref.vercel.app/assets/itbafa-c79d4692.png",
+            "date": "July 2022 - October 2022",
+            "points": [
+              "Designed and developed an advanced online platform dedicated to the sale of computer storage products.",
+              "Established a seamless connection among clients, resellers, and sellers in the computer storage domain.",
+              "Implemented features to simplify the purchasing process and enhance collaboration."
+            ]
+          },
+          {
+            "title": "End-of-Studies Internship",
+            "company_name": "Centre National de l'informatique (CNI)",
+            "icon": "https://porfolio-achref.vercel.app/assets/cni-cf4d1cc3.png",
+            "date": "February 2021 - July 2021",
+            "points": [
+              "Designed and developed an online learning platform.",
+              "Provide courses dedicated to government officials and the general public.",
+              "Integrated features for an enriching learning experience."
+            ]
+          }
         ]
       },
-      {
-        "Company Immersion Internship": "Company Immersion Internship",
-        "date": "July 2022 - October 2022",
-        "points": [
-          "Designed and developed an advanced online platform dedicated to the sale of computer storage products.",
-          "Established a seamless connection among clients, resellers, and sellers in the computer storage domain.",
-          "Implemented features to simplify the purchasing process and enhance collaboration."
-        ]
-      },
-      {
-        "End-of-Studies Internship": "End-of-Studies Internship",
-        "date": "February 2021 - July 2021",
-        "points": [
-          "Designed and developed an online learning platform.",
-          "Provide courses dedicated to government officials and the general public.",
-          "Integrated features for an enriching learning experience."
-        ]
-      }
-    ],
     "projects": {
         "myWork": "My work",
         "projects": "Projects.",
-        "projectsDescription": "Following projects showcase my skills and experience through real-world examples of my work. Each project is briefly described with links to code repositories and live demos. It reflects my ability to solve complex problems, work with different technologies, and manage projects effectively."
+        "projectsDescription": "Following projects showcase my skills and experience through real-world examples of my work. Each project is briefly described with links to code repositories and live demos. It reflects my ability to solve complex problems, work with different technologies, and manage projects effectively.",
+        "dgtec": {
+            "description": "Web-based platform for NAS and SAN server sales with robust search and filtering, a seamless shopping cart and order features, personalized Customer Area."
+        },
+        "itbafa": {
+            "description": "Web application showcasing a startup, its services and carreer opportunities, built on WordPress with custom JavaScript and CSS."
+        },
+        "estateably": {
+            "description": "A comprehensive platform for professionals to digitize their estate administration practice."
+        }
     },
     "contact": {
         "getInTouch": "Get in touch",
