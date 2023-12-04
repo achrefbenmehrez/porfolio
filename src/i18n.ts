@@ -73,7 +73,7 @@ i18n
     detection: options,
     fallbackLng: "en",
     backend: {
-      loadPath: "../locales/{{lng}}.json",
+      loadPath: "locales/{{lng}}.json",
     },
     supportedLngs: ["de", "en", "es", "fr"],
     interpolation: {
