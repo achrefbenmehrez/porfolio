@@ -1,7 +1,87 @@
 {
-    "Home": "Accueil",
-    "About": "À propos",
-    "Contact": "Contact",
-    "Work": "Experiences Professionnelles",
-    "Projects": "Projets"
-}
+    "navbar": {
+      "home": "Accueil",
+      "about": "À propos",
+      "services": "Services",
+      "projects": "Projets",
+      "work": "Expérience",
+      "contact": "Contact"
+    },
+    "hero": {
+      "headline": "Salut, je suis",
+      "name": "Achref",
+      "description": {
+        "part1": "Je développe des services web, des interfaces utilisateur et des",
+        "part2": "applications web fullstack."
+      }
+    },
+    "about": {
+        "introduction": "Introduction",
+        "overview": "Vue d'ensemble.",
+        "description": "Je suis un développeur de logiciels compétent avec de l'expérience en Javascript, PHP, Java et Python, et une expertise dans des frameworks tels que Node.js, Laravel, Spring Boot, Django, Flask, Reactjs et Angular. J'apprends rapidement et collabore étroitement avec les clients pour créer des solutions efficaces, évolutives et conviviales qui résolvent des problèmes du monde réel. Travaillons ensemble pour donner vie à vos idées !",
+        "services": [
+          "Développeur Backend",
+          "Développeur Frontend",
+          "Architecte de base de données",
+          "Développeur Cloud"
+        ]
+      },
+      "work": {
+        "introduction": "Ce que j'ai fait jusqu'à présent",
+        "overview": "Expérience professionnelle."
+      },
+      "experiences": [
+        {
+          "Engineer Internship": "Stage d'ingénieur",
+          "date": "Juin 2023 - Août 2023",
+          "points": [
+            "Développé une plateforme ERP complète pour la gestion des ressources humaines, des projets et des tâches.",
+            "Implémentation de fonctionnalités incluant le suivi des employés, la gestion de projet et des tableaux de bord personnalisables.",
+            "Assuré une intégration transparente avec Odoo pour une synchronisation efficace des données.",
+            "Fourni une solution centralisée pour optimiser la gestion des ressources et des projets."
+          ]
+        },
+        {
+          "Company Immersion Internship": "Stage d'immersion en entreprise",
+          "date": "Juillet 2022 - Octobre 2022",
+          "points": [
+            "Conçu et développé une plateforme en ligne avancée dédiée à la vente de produits de stockage informatique.",
+            "Établi une connexion transparente entre les clients, les revendeurs et les vendeurs dans le domaine du stockage informatique.",
+            "Implémentation de fonctionnalités pour simplifier le processus d'achat et améliorer la collaboration."
+          ]
+        },
+        {
+          "End-of-Studies Internship": "Stage de fin d'études",
+          "date": "Février 2021 - Juillet 2021",
+          "points": [
+            "Conçu et développé une plateforme d'apprentissage en ligne.",
+            "Dispensé des cours dédiés aux fonctionnaires et au grand public.",
+            "Intégration de fonctionnalités pour une expérience d'apprentissage enrichissante."
+          ]
+        }
+      ],
+      "projects": {
+        "myWork": "Mon travail",
+        "projects": "Projets.",
+        "projectsDescription": "Les projets suivants illustrent mes compétences et mon expérience à travers des exemples concrets de mon travail. Chaque projet est brièvement décrit avec des liens vers les référentiels de code et des démos en direct. Cela reflète ma capacité à résoudre des problèmes complexes, à travailler avec différentes technologies et à gérer efficacement des projets."
+      },
+      "contact": {
+        "getInTouch": "Me Contacter",
+        "contact": "Contact",
+        "yourName": "Votre nom",
+        "yourEmail": "Votre email",
+        "yourMessage": "Votre message",
+        "namePlaceholder": "Quel est votre bon nom ?",
+        "emailPlaceholder": "Quelle est votre adresse email ?",
+        "messagePlaceholder": "Que voulez-vous dire ?",
+        "send": "Envoyer",
+        "sending": "Envoi en cours...",
+        "successMessage": "Merci. Je vous répondrai dès que possible.",
+        "errorMessage": "Oh, quelque chose s'est mal passé. Veuillez réessayer.",
+        "formEmpty": "Veuillez remplir le formulaire avant de soumettre.",
+        "formErrors": "Veuillez remplir correctement le formulaire avant de soumettre.",
+        "invalidEmail": "Entrez une adresse e-mail valide.",
+        "requiredField": "{{field}} est obligatoire.",
+        "toName": "Contact Portfolio"
+      }
+    }
