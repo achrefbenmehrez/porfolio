@@ -247,7 +247,7 @@ const projects = [
       "A comprehensive platform for professionals to digitize their estate administration practice.",
     tags: [
       {
-        name: "Webflow",
+        name: "NodeJs",
         color: "blue-text-gradient",
       },
       {
@@ -259,11 +259,11 @@ const projects = [
         color: "pink-text-gradient",
       },
       {
-        name: "NodeJS",
+        name: "Stripe",
         color: "yellow-text-gradient",
       },
       {
-        name: "Stripe",
+        name: "Webflow",
         color: "yellow-text-gradient",
       },
     ],
@@ -280,12 +280,16 @@ const projects = [
         color: "blue-text-gradient",
       },
       {
-        name: "Typescript",
+        name: "NestJs",
         color: "green-text-gradient",
       },
       {
-        name: "APIs",
+        name: "MongoDB",
         color: "pink-text-gradient",
+      },
+      {
+        name: "Tailwind",
+        color: "yellow-text-gradient",
       }
     ],
     image: ijatfarej,
