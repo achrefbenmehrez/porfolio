@@ -51,6 +51,7 @@ import freelance from "./company/freelance.png";
 import dgtecScreenshot from "./dgtecScreenshot.png";
 import itbafaScreenshot from "./itbafaScreenshot.png";
 import estateably from "./estateably.png";
+import ijatfarej from "./ijatfarej.png";
 
 export {
   logo,
@@ -99,6 +100,7 @@ export {
   itbafaScreenshot,
   dgtecScreenshot,
   estateably,
+  ijatfarej,
   tripguide,
   database,
   freelance,

@@ -21,6 +21,7 @@ import {
   itbafaScreenshot,
   dgtecScreenshot,
   estateably,
+  ijatfarej,
   threejs,
   database,
   cloud,
@@ -269,6 +270,27 @@ const projects = [
     image: estateably,
     preview_link: "https://www.estateably.com",
   },
+  {
+    name: "Ija Tfarej",
+    description:
+      "Developing a cutting-edge streaming platform that delivers an immersive and personalized entertainment experience with a vast library of movies and TV shows accessible anytime, anywhere.",
+    tags: [
+      {
+        name: "ReactJs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Typescript",
+        color: "green-text-gradient",
+      },
+      {
+        name: "APIs",
+        color: "pink-text-gradient",
+      }
+    ],
+    image: ijatfarej,
+    preview_link: "https://ija-tfarej.netlify.app",
+  }
 ];
 
 export { services, technologies, experiences, testimonials, projects };
