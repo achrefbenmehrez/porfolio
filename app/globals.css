@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Palette: warm paper + ink, one vermilion signal colour. All pairs checked for WCAG AA. */
+:root {
+  --paper: oklch(0.972 0.007 85);
+  --paper-2: oklch(0.945 0.009 82);
+  --ink: oklch(0.22 0.012 60);
+  --muted: oklch(0.45 0.012 60);
+  --rule: oklch(0.85 0.009 80);
+  --signal: oklch(0.52 0.19 33);
+  --on-signal: oklch(0.985 0.006 85);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --paper: oklch(0.185 0.01 60);
+  --paper-2: oklch(0.225 0.011 60);
+  --ink: oklch(0.94 0.008 85);
+  --muted: oklch(0.74 0.01 75);
+  --rule: oklch(0.33 0.01 60);
+  --signal: oklch(0.75 0.15 42);
+  --on-signal: oklch(0.17 0.01 60);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-signal: var(--signal);
+  --color-on-signal: var(--on-signal);
+  --font-sans: var(--font-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-martian), ui-monospace, monospace;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "kern";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--on-signal);
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Contact block sits on the signal colour, so focus must switch to ink there. */
+.on-signal :focus-visible {
+  outline-color: var(--on-signal);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+
+.rise {
+  animation: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

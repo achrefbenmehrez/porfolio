@@ -1,0 +1,82 @@
+export const locales = ["en", "fr"] as const;
+export type Locale = (typeof locales)[number];
+
+export const caseSlugs = [
+  "realsmile",
+  "bookndish",
+  "invoice-processing",
+  "smilediag",
+  "umrahdeals",
+  "dgtec",
+] as const;
+export type CaseSlug = (typeof caseSlugs)[number];
+
+export type CaseStudy = {
+  slug: CaseSlug;
+  name: string;
+  tagline: string;
+  /** Employer or context, e.g. "Trends Digital" or "Personal product". */
+  context: string;
+  period?: string;
+  url?: string;
+  stack: string[];
+  summary: string;
+  problem: string;
+  built: string[];
+  role: string;
+  outcomes: string[];
+  /** Workflow steps, only as described in the CV. */
+  flow?: string[];
+  images?: { src: string; alt: string; width: number; height: number; caption?: string }[];
+};
+
+export type Job = {
+  employer: string;
+  location: string;
+  title: string;
+  dates: string;
+  points: string[];
+};
+
+export type Content = {
+  meta: { title: string; description: string };
+  ui: {
+    skip: string;
+    nav: { work: string; experience: string; skills: string; contact: string };
+    themeToggle: string;
+    languageName: string;
+    switchTo: string;
+    downloadCv: string;
+    contactMe: string;
+    sections: {
+      work: string;
+      experience: string;
+      skills: string;
+      education: string;
+      languages: string;
+      contact: string;
+    };
+    readCase: string;
+    caseLabels: {
+      problem: string;
+      built: string;
+      role: string;
+      stack: string;
+      outcomes: string;
+      flow: string;
+      visit: string;
+      back: string;
+      next: string;
+    };
+    contactLead: string;
+    basedIn: string;
+    stackLabel: string;
+    footer: string;
+  };
+  hero: { role: string; summary: [string, string]; focus: string[] };
+  cases: Record<CaseSlug, CaseStudy>;
+  experience: Job[];
+  skills: { group: string; items: string[] }[];
+  education: { degree: string; school: string; dates: string }[];
+  languages: { name: string; level: string }[];
+};

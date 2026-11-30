@@ -1,20 +1,32 @@
-# Build and Deploy a Fantastic 3D Portfolio Website with Three.js and React.js
-![3D Portfolio](https://i.ibb.co/9ykhLtM/Thumbnail.png)
+# achrefbenmehrez.vercel.app
 
-## Introduction
-The most impressive websites in the world use 3D graphics and animations to bring their content to life. Learn how to build your own ThreeJS 3D Developer Portfolio today! 
- 
-In this course, you'll learn the following:
-- ThreeJS - a powerful 3D graphics library for rendering and animating the 3D model
-- React Three Fiber - a popular library for creating 3D graphics with ThreeJS in React
-- TailwindCSS - a popular utility-first CSS styling framework
-- Framer Motion - the most popular library used to bring your React website to life with animations
-You'll also learn how to:
-- Load, create and customize stunning 3D models and geometries with various lights, as well as understand the 3D world with a camera and positioning of an object in space.
-- Make your code reusable and scalable using Higher Order Components (HOCs) and other industry-standard best practices
-- Implement sending emails through a form on the website
-- Ensure responsiveness across all devices and improve your site's performance using Suspense and Preload.
+Personal portfolio of Achref Ben Mehrez. Next.js (App Router) + TypeScript + Tailwind CSS 4, exported as a fully static site (`out/`), English and French.
 
-## Want to land your dream programming job in 3 - 6 months?
-⭐ JSM Masterclass Experience - https://jsmastery.pro/masterclass
-Become a Software Engineer. Guaranteed.
+## Edit content
+
+All text lives in typed data files; components never need to change for content edits.
+
+| File | What it holds |
+|---|---|
+| `content/site.ts` | Name, email, profile links, site URL, CV PDF paths |
+| `content/en.ts` | English copy: hero, case studies, experience, skills, education, languages, UI labels |
+| `content/fr.ts` | French copy, same shape (TypeScript fails the build if a key is missing) |
+| `content/types.ts` | The content shape and the list/order of case studies (`caseSlugs`) |
+
+Images go in `public/work/`; CV PDFs go in `public/cv/` with the names set in `content/site.ts`.
+
+## Commands
+
+```bash
+npm install
+npm run dev     # http://localhost:3000/en/
+npm run build   # static export to out/
+npm start       # serve out/ locally
+```
+
+## Deploy
+
+- **Vercel:** import the repo; the Next.js preset works as is.
+- **Cloudflare Pages:** build command `npm run build`, output directory `out`.
+
+`/` is a small static page (`public/index.html`) that sends visitors to `/fr/` or `/en/` based on browser language.
