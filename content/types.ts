@@ -27,7 +27,8 @@ export type CaseStudy = {
   outcomes: string[];
   /** Workflow steps, only as described in the CV. */
   flow?: string[];
-  images?: { src: string; alt: string; width: number; height: number; caption?: string }[];
+  /** First image is the cover (home thumbnail + top of the case page); the rest render as feature blocks. */
+  images?: { src: string; alt: string; width: number; height: number; title?: string; caption?: string }[];
 };
 
 export type Job = {
@@ -67,6 +68,7 @@ export type Content = {
       visit: string;
       back: string;
       next: string;
+      product: string;
     };
     contactLead: string;
     basedIn: string;

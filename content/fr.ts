@@ -35,6 +35,7 @@ export const fr: Content = {
       visit: "Voir le site",
       back: "Tous les projets",
       next: "Étude de cas suivante",
+      product: "Dans le produit",
     },
     contactLead:
       "Ouvert aux postes full-stack et de lead engineer. L'e-mail est le moyen le plus rapide de me joindre.",
@@ -54,8 +55,10 @@ export const fr: Content = {
     realsmile: {
       slug: "realsmile",
       images: [
-        { src: "/work/realsmile-cases.webp", alt: "Liste des cas RealSmile : patients, dentiste et statut du traitement, de la soumission incomplète à l'expédition.", width: 632, height: 578, caption: "Liste des cas par statut (données de test)." },
-        { src: "/work/realsmile-attention.webp", alt: "Panneau d'accueil RealSmile : un plan de traitement à approuver et une facture en retard.", width: 974, height: 354, caption: "À traiter : plans à approuver, factures en retard (données de test)." },
+        { src: "/work/realsmile-cases.webp", alt: "Liste des cas RealSmile : patients, dentiste et statut du traitement, de la soumission incomplète à l'approbation, la fabrication et l'expédition.", width: 632, height: 578, caption: "Chaque cas suit un même parcours : soumission, conception du plan, approbation, fabrication, expédition (données de test)." },
+        { src: "/work/realsmile-invoices.webp", alt: "Liste des factures avec montants, reste à payer et statuts payé, partiellement payé et non payé.", width: 990, height: 625, title: "Facturation et paiements partiels", caption: "L'approbation déclenche la facture ; les cliniques peuvent payer en plusieurs fois et le reste à payer est suivi par facture." },
+        { src: "/work/realsmile-app-future-smile.webp", alt: "Écran AI Future Smile de l'application patient : selfie guidé et aperçu du sourire après traitement, avec bouton Start.", width: 438, height: 830, title: "AI Future Smile (application Flutter)", caption: "Un selfie guidé devient une simulation avant/après que les cliniques utilisent pour convaincre les patients." },
+        { src: "/work/realsmile-app-booking.webp", alt: "Parcours de réservation de l'application patient, étape 2 sur 4 : récapitulatif du rendez-vous, choix de la date et créneaux disponibles.", width: 438, height: 830, title: "Prise de rendez-vous", caption: "Les patients réservent une consultation au cabinet ou en ligne avec leur dentiste depuis l'application." },
       ],
       name: "RealSmile",
       tagline: "Plateforme de traitement par aligneurs",
@@ -89,7 +92,11 @@ export const fr: Content = {
     bookndish: {
       slug: "bookndish",
       images: [
-        { src: "/work/bookndish.webp", alt: "Page d'accueil de BookNDish avec une démonstration du plan de salle : tables et commande en cours.", width: 1360, height: 850, caption: "bookndish.com, démonstration du plan de salle." },
+        { src: "/work/bookndish-kitchen.webp", alt: "Écran cuisine : commandes ouvertes venant de la caisse, du QR, du téléphone, de WhatsApp et de la livraison, avec postes, places, services et minuteurs, dont une en retard.", width: 1440, height: 900, caption: "Écran cuisine en temps réel : toutes les sources de commande sur un écran, avec minuteur par ticket (données de démonstration)." },
+        { src: "/work/bookndish-floor.webp", alt: "Plan de salle et terrasse avec le statut des tables, et un panneau des réservations à venir et de la liste d'attente.", width: 1440, height: 742, title: "Plan de salle et réservations", caption: "Statut des tables en direct par zone, avec les réservations à venir et la liste d'attente à côté du plan." },
+        { src: "/work/bookndish-pos.webp", alt: "Caisse pour la table T10 : catégories et plats, choix de la place et du service, nouvelle tournée avec code promo et bouton d'envoi en cuisine.", width: 1440, height: 790, title: "Point de vente", caption: "Tournées par place et par service, codes promo et plats mis en attente sur l'addition avant l'envoi en cuisine." },
+        { src: "/work/bookndish-qr.webp", alt: "Vue mobile du client : panier de commande QR avec trois plats et un bouton « Place order ».", width: 720, height: 900, title: "Commande par QR code", caption: "Les clients commandent depuis leur propre téléphone, à table." },
+        { src: "/work/bookndish-inventory.webp", alt: "Écran des stocks : valeur du stock, ingrédients suivis, articles à surveiller, niveaux de stock avec seuils et derniers mouvements.", width: 1440, height: 900, title: "Stocks", caption: "Les niveaux de stock viennent d'un registre de mouvements : chaque livraison, vente, transfert et inventaire." },
       ],
       name: "BookNDish",
       tagline: "SaaS de gestion de restaurant",
@@ -123,7 +130,10 @@ export const fr: Content = {
     "invoice-processing": {
       slug: "invoice-processing",
       images: [
-        { src: "/work/invoice-dashboard.webp", alt: "Accueil de la plateforme : liste de démarrage, documents à vérifier, prêts à exporter, paiements sans justificatif et tableau des clients.", width: 1360, height: 680, caption: "Écran d'accueil d'un cabinet (données de test)." },
+        { src: "/work/invoice-review.webp", alt: "Écran de vérification : la facture fournisseur à gauche, les champs lus à droite (matricule fiscal, numéro, dates, totaux, TVA, droit de timbre) et un contrôle vert de cohérence des totaux.", width: 1176, height: 1180, caption: "Vérification : la facture à côté de ce qui a été lu, totaux et TVA contrôlés avant validation (données de démonstration)." },
+        { src: "/work/invoice-duplicate.webp", alt: "Une facture scannée signalée comme copie d'un autre document, avec les champs lus encadrés sur le scan et les champs incertains marqués « Check ».", width: 1300, height: 680, title: "Détection des doublons", caption: "Un document qui ressemble à la copie d'un autre est signalé avant toute validation, et chaque champ incertain est marqué à vérifier." },
+        { src: "/work/invoice-entry.webp", alt: "Écriture proposée pour la facture : comptes d'achats, de TVA déductible et fournisseur, colonnes débit et crédit, écriture équilibrée.", width: 1176, height: 860, title: "Écritures prêtes à comptabiliser", caption: "Chaque facture devient une écriture équilibrée sur les comptes du client, prête pour le logiciel comptable." },
+        { src: "/work/invoice-exports.webp", alt: "Écran d'export : choix du client et de la période, boutons de téléchargement FEC, Sage 100, Cegid, Ciel, Odoo, CSV et récapitulatif de TVA.", width: 700, height: 570, title: "Exports", caption: "Les documents validés s'exportent par client et par période vers le logiciel comptable, sans jamais comptabiliser deux fois la même écriture." },
       ],
       name: "Plateforme de traitement de factures",
       tagline: "Automatisation de la comptabilité fournisseurs",
@@ -154,7 +164,9 @@ export const fr: Content = {
     smilediag: {
       slug: "smilediag",
       images: [
-        { src: "/work/smilediag-plan.webp", alt: "Studio de planification SmileDiag : arcade supérieure en 3D avec attachements, schéma dentaire, résumé du plan et séquencement.", width: 1600, height: 900, caption: "Studio de planification, vue du plan (cas de test)." },
+        { src: "/work/smilediag-plan.webp", alt: "Studio de planification SmileDiag : arcade supérieure en 3D avec attachements, schéma dentaire, résumé du plan et séquencement.", width: 1600, height: 900, caption: "Studio de planification : 28 aligneurs séquencés sur une frise, avec réglages dent par dent (cas de test)." },
+        { src: "/work/smilediag-segmentation.webp", alt: "Scan de l'arcade supérieure, chaque dent segmentée dans sa couleur et numérotée selon la notation FDI.", width: 640, height: 540, title: "Segmentation neuronale des dents", caption: "Le scan buccal brut est séparé en dents et gencive, et chaque dent est numérotée." },
+        { src: "/work/smilediag-compare.webp", alt: "Écran de comparaison : modèles d'étape SmileDiag contrôlés par rapport aux fichiers de la plateforme, carte des écarts ±1 mm sur l'arcade et tableaux par étape et par dent marqués conformes.", width: 1500, height: 780, title: "Contrôlé face à RealSmile", caption: "Les modèles d'étape exportés par SmileDiag sont comparés aux fichiers de la plateforme, étape par étape et dent par dent." },
       ],
       name: "SmileDiag",
       tagline: "SaaS de planification orthodontique 3D",

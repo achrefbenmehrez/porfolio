@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { alternates, caseSlugs, getContent, locales, openGraphBase, type CaseSlug, type Locale } from "@/content";
+import { alternates, caseSlugs, getContent, locales, openGraphBase, type CaseSlug, type CaseStudy, type Locale } from "@/content";
 
 type Props = { params: Promise<{ lang: Locale; slug: CaseSlug }> };
 
@@ -28,6 +28,7 @@ export default async function CaseStudyPage({ params }: Props) {
   const L = t.ui.caseLabels;
   const nextSlug = caseSlugs[(caseSlugs.indexOf(slug) + 1) % caseSlugs.length];
   const next = t.cases[nextSlug];
+  const [cover, ...features] = c.images ?? [];
 
   return (
     <article className="mx-auto max-w-7xl px-5 pb-20 pt-6 sm:px-8">
@@ -68,6 +69,13 @@ export default async function CaseStudyPage({ params }: Props) {
         </dl>
       </header>
 
+      {cover && (
+        <figure className="mt-12">
+          <Shot img={cover} eager />
+          {cover.caption && <figcaption className="mt-3 text-sm text-muted">{cover.caption}</figcaption>}
+        </figure>
+      )}
+
       <div className="grid gap-x-12 gap-y-14 py-14 lg:grid-cols-[14rem_1fr]">
         <h2 className="text-xl font-bold tracking-tight">{L.problem}</h2>
         <p className="max-w-[60ch] text-2xl leading-snug tracking-tight">{c.problem}</p>
@@ -105,23 +113,23 @@ export default async function CaseStudyPage({ params }: Props) {
         </ul>
       </div>
 
-      {c.images && (
-        <div className="grid gap-8 md:grid-cols-2">
-          {c.images.map((img) => (
-            <figure key={img.src}>
-              <img
-                src={img.src}
-                alt={img.alt}
-                width={img.width}
-                height={img.height}
-                loading="lazy"
-                decoding="async"
-                className="h-auto w-full rounded-lg border border-rule"
-              />
-              {img.caption && <figcaption className="mt-2 text-sm text-muted">{img.caption}</figcaption>}
-            </figure>
-          ))}
-        </div>
+      {features.length > 0 && (
+        <section aria-labelledby="product-title" className="border-t border-rule pt-14">
+          <h2 id="product-title" className="text-xl font-bold tracking-tight">
+            {L.product}
+          </h2>
+          <div className="mt-10 space-y-20">
+            {features.map((img) => (
+              <figure key={img.src} className="grid gap-6 lg:grid-cols-[14rem_1fr] lg:gap-12">
+                <figcaption className="lg:pt-2">
+                  {img.title && <h3 className="text-lg font-semibold tracking-tight">{img.title}</h3>}
+                  {img.caption && <p className="mt-2 leading-relaxed text-muted">{img.caption}</p>}
+                </figcaption>
+                <Shot img={img} />
+              </figure>
+            ))}
+          </div>
+        </section>
       )}
 
       <nav aria-label={L.next} className="mt-20 border-t border-ink pt-6">
@@ -136,5 +144,21 @@ export default async function CaseStudyPage({ params }: Props) {
         </a>
       </nav>
     </article>
+  );
+}
+
+type Img = NonNullable<CaseStudy["images"]>[number];
+
+function Shot({ img, eager = false }: { img: Img; eager?: boolean }) {
+  return (
+    <img
+      src={img.src}
+      alt={img.alt}
+      width={img.width}
+      height={img.height}
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+      className={`h-auto w-full rounded-lg border border-rule bg-paper-2 ${img.height > img.width ? "max-w-xs" : ""} shadow-[0_1px_0_var(--rule),0_24px_48px_-24px_oklch(0.2_0.01_60/0.25)]`}
+    />
   );
 }

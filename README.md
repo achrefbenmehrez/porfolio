@@ -13,7 +13,13 @@ All text lives in typed data files; components never need to change for content 
 | `content/fr.ts` | French copy, same shape (TypeScript fails the build if a key is missing) |
 | `content/types.ts` | The content shape and the list/order of case studies (`caseSlugs`) |
 
-Images go in `public/work/`; CV PDFs go in `public/cv/` with the names set in `content/site.ts`.
+Images go in `public/work/` (WebP). In each case study's `images` list, the first image is the cover; the rest render as feature blocks with their `title` and `caption`. The home page shows a 640px copy of the cover named `<name>-640.webp`:
+
+```bash
+ffmpeg -i public/work/name.webp -vf "scale='min(640,iw)':-2" public/work/name-640.webp
+```
+
+CV PDFs go in `public/cv/` with the names set in `content/site.ts`.
 
 ## Commands
 

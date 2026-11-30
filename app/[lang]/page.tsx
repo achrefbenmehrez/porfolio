@@ -10,6 +10,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { alternates: alternates(lang, "/") };
 }
 
+// Home thumbnails: 640px copies made next to each image (see README, "Images").
+const thumb = (src: string) => src.replace(/\.webp$/, "-640.webp");
+
 function personJsonLd(t: Content) {
   return {
     "@context": "https://schema.org",
@@ -45,13 +48,14 @@ export default async function Home({ params }: Props) {
         <ol className="border-t border-rule">
           {caseSlugs.map((slug, i) => {
             const c = t.cases[slug];
+            const cover = c.images?.[0];
             return (
               <li key={slug} className="border-b border-rule">
                 <a
                   href={`/${lang}/work/${slug}/`}
-                  className="group grid gap-x-6 gap-y-2 py-6 sm:grid-cols-[3rem_1fr] lg:grid-cols-[3rem_1fr_16rem]"
+                  className="group grid gap-x-8 gap-y-4 py-8 sm:grid-cols-[3rem_1fr] lg:grid-cols-[3rem_1fr_22rem] lg:items-center"
                 >
-                  <span aria-hidden="true" className="font-mono text-sm text-muted sm:pt-1.5">
+                  <span aria-hidden="true" className="font-mono text-sm text-muted sm:pt-1.5 lg:self-start lg:pt-3">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span>
@@ -62,18 +66,27 @@ export default async function Home({ params }: Props) {
                       <span className="text-muted">: {c.tagline}</span>
                     </span>
                     <span className="mt-2 block max-w-[62ch] text-muted">{c.summary}</span>
-                    <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-signal">
+                    <span className="mt-3 block font-mono text-xs leading-relaxed text-muted">
+                      {c.context} · {c.stack.slice(0, 5).join(" · ")}
+                    </span>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-signal">
                       {t.ui.readCase}
                       <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">
                         →
                       </span>
                     </span>
                   </span>
-                  <span className="font-mono text-xs leading-relaxed text-muted sm:col-start-2 lg:col-start-auto lg:pt-2">
-                    {c.context}
-                    <br />
-                    {c.stack.slice(0, 5).join(" · ")}
-                  </span>
+                  {cover && (
+                    <img
+                      src={thumb(cover.src)}
+                      alt=""
+                      width={640}
+                      height={Math.round((640 * cover.height) / cover.width)}
+                      loading="lazy"
+                      decoding="async"
+                      className="aspect-[16/10] w-full rounded-md border border-rule bg-paper-2 object-cover object-top transition-transform duration-500 ease-out group-hover:-translate-y-1 sm:col-start-2 lg:col-start-auto"
+                    />
+                  )}
                 </a>
               </li>
             );

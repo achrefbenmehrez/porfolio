@@ -34,6 +34,7 @@ export const en: Content = {
       visit: "Visit site",
       back: "All work",
       next: "Next case study",
+      product: "Inside the product",
     },
     contactLead: "Open to full-stack and lead engineering roles. Email is the fastest way to reach me.",
     basedIn: "Based in",
@@ -52,8 +53,10 @@ export const en: Content = {
     realsmile: {
       slug: "realsmile",
       images: [
-        { src: "/work/realsmile-cases.webp", alt: "RealSmile case list: patients, dentist and treatment status from incomplete submission to shipped and finished.", width: 632, height: 578, caption: "Case list by status (test data)." },
-        { src: "/work/realsmile-attention.webp", alt: "RealSmile home panel listing a treatment plan awaiting approval and an overdue invoice.", width: 974, height: 354, caption: "What needs attention: plans to approve, overdue invoices (test data)." },
+        { src: "/work/realsmile-cases.webp", alt: "RealSmile case list: patients, dentist and treatment status from incomplete submission through approval, fabrication and shipping.", width: 632, height: 578, caption: "Every case moves through one pipeline: submission, plan design, approval, fabrication, shipping (test data)." },
+        { src: "/work/realsmile-invoices.webp", alt: "Invoice list with amounts, remaining balance and statuses paid, partially paid and unpaid.", width: 990, height: 625, title: "Invoicing and partial payments", caption: "Approval triggers the invoice; clinics can pay in several instalments and the remaining balance is tracked per invoice." },
+        { src: "/work/realsmile-app-future-smile.webp", alt: "Patient app screen AI Future Smile: take a guided selfie and preview how your smile could look after treatment, with Start button.", width: 438, height: 830, title: "AI Future Smile (Flutter app)", caption: "A guided selfie becomes a before-and-after simulation that clinics use to win patients." },
+        { src: "/work/realsmile-app-booking.webp", alt: "Patient app booking flow, step 2 of 4: appointment summary, date picker and available time slots.", width: 438, height: 830, title: "Booking", caption: "Patients book in-person or online consultations with their dentist from the app." },
       ],
       name: "RealSmile",
       tagline: "Clear-aligner treatment platform",
@@ -87,7 +90,11 @@ export const en: Content = {
     bookndish: {
       slug: "bookndish",
       images: [
-        { src: "/work/bookndish.webp", alt: "BookNDish home page with a live floor-plan demo showing tables and a running order.", width: 1360, height: 850, caption: "bookndish.com, live floor-plan demo." },
+        { src: "/work/bookndish-kitchen.webp", alt: "Kitchen display: open orders from the till, QR, phone, WhatsApp and delivery, with station tags, seats, courses and timers, one flagged as running long.", width: 1440, height: 900, caption: "Real-time kitchen display: every order source on one screen, with timers per ticket (demo data)." },
+        { src: "/work/bookndish-floor.webp", alt: "Floor plan of the dining room and terrace with table statuses, and a side panel of upcoming reservations and the waiting list.", width: 1440, height: 742, title: "Floor plan and reservations", caption: "Live table status across zones, with upcoming bookings and the waiting list next to the plan." },
+        { src: "/work/bookndish-pos.webp", alt: "Point of sale for table T10: menu categories and dishes, seat and course selection, the new round with coupon field and a send-to-kitchen button.", width: 1440, height: 790, title: "Point of sale", caption: "Rounds by seat and course, coupons, and items held on the bill before they go to the kitchen." },
+        { src: "/work/bookndish-qr.webp", alt: "Guest phone view: QR order basket with three dishes and a Place order button.", width: 720, height: 900, title: "QR ordering", caption: "Guests order from their own phone at the table." },
+        { src: "/work/bookndish-inventory.webp", alt: "Inventory screen: stock value, tracked ingredients, items needing attention, stock levels with par values and a list of recent stock movements.", width: 1440, height: 900, title: "Inventory", caption: "Stock levels come from a movement ledger: every delivery, sale, transfer and count." },
       ],
       name: "BookNDish",
       tagline: "Restaurant operations SaaS",
@@ -121,7 +128,10 @@ export const en: Content = {
     "invoice-processing": {
       slug: "invoice-processing",
       images: [
-        { src: "/work/invoice-dashboard.webp", alt: "Invoice platform home: onboarding checklist, documents to review, ready to export, payments without a document, and a client table.", width: 1360, height: 680, caption: "Accounting firm home screen (test data)." },
+        { src: "/work/invoice-review.webp", alt: "Invoice review screen: the supplier invoice on the left, the fields that were read on the right (tax ID, number, dates, totals, VAT, stamp duty) and a green check that the totals add up.", width: 1176, height: 1180, caption: "Review: the invoice next to what was read, with totals and tax checked before approval (demo data)." },
+        { src: "/work/invoice-duplicate.webp", alt: "A scanned invoice flagged as a copy of another document, with the read fields boxed on the scan and uncertain fields marked Check.", width: 1300, height: 680, title: "Duplicate flagging", caption: "A document that looks like a copy of another is flagged before anyone approves it, and every field the reader is unsure of is marked for a check." },
+        { src: "/work/invoice-entry.webp", alt: "Proposed journal entry for the invoice: purchases, deductible VAT and supplier accounts with debit and credit columns, marked as balanced.", width: 1176, height: 860, title: "Ready-to-post entries", caption: "Each invoice becomes a balanced journal entry on the client's accounts, ready for the accounting software." },
+        { src: "/work/invoice-exports.webp", alt: "Exports screen: client and period selection, and buttons to download FEC, Sage 100, Cegid, Ciel, Odoo, CSV and a VAT summary.", width: 700, height: 570, title: "Exports", caption: "Approved documents export per client and period to the accounting software, without posting the same entry twice." },
       ],
       name: "Invoice Processing Platform",
       tagline: "Accounts-payable automation",
@@ -152,7 +162,9 @@ export const en: Content = {
     smilediag: {
       slug: "smilediag",
       images: [
-        { src: "/work/smilediag-plan.webp", alt: "SmileDiag planning studio: 3D upper arch with attachments, tooth chart, aligner plan summary and staging timeline.", width: 1600, height: 900, caption: "Planning studio, plan view (test case)." },
+        { src: "/work/smilediag-plan.webp", alt: "SmileDiag planning studio: 3D upper arch with attachments, tooth chart, aligner plan summary and staging timeline.", width: 1600, height: 900, caption: "Planning studio: 28 aligners staged on a timeline, with per-tooth controls (test case)." },
+        { src: "/work/smilediag-segmentation.webp", alt: "Upper arch scan with each tooth segmented in its own colour and labelled with its FDI number.", width: 640, height: 540, title: "Neural tooth segmentation", caption: "The raw mouth scan is split into individual teeth and gum, and each tooth is numbered." },
+        { src: "/work/smilediag-compare.webp", alt: "Comparison screen: SmileDiag stage models checked against the platform's stage files, with a ±1 mm deviation heatmap on the arch and per-stage and per-tooth tables marked compliant.", width: 1500, height: 780, title: "Checked against RealSmile", caption: "Stage models exported by SmileDiag are compared with the platform's files, stage by stage and tooth by tooth." },
       ],
       name: "SmileDiag",
       tagline: "3D orthodontic planning SaaS",
