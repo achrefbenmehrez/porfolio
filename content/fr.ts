@@ -25,6 +25,8 @@ export const fr: Content = {
       contact: "Contact",
     },
     readCase: "Lire l'étude de cas",
+    more: "Voir {n} de plus",
+    cv: "CV",
     caseLabels: {
       problem: "Le problème",
       built: "Ce que j'ai construit",

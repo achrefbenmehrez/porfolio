@@ -58,6 +58,9 @@ export type Content = {
       contact: string;
     };
     readCase: string;
+    /** "{n}" is replaced by the number of hidden items. */
+    more: string;
+    cv: string;
     caseLabels: {
       problem: string;
       built: string;
