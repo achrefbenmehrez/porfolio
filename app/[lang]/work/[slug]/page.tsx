@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { alternates, caseSlugs, getContent, locales, openGraphBase, type CaseSlug, type Locale } from "@/content";
 import { Stage, isPortrait, type Img } from "@/components/Stage";
+import { ExtLinks } from "@/components/ExtLinks";
 
 type Props = { params: Promise<{ lang: Locale; slug: CaseSlug }> };
 
@@ -52,7 +53,7 @@ export default async function CaseStudyPage({ params }: Props) {
         {L.back}
       </a>
 
-      <header className="mt-8 grid gap-10 pb-12 lg:grid-cols-[1fr_20rem] lg:items-end">
+      <header className="mt-8 grid gap-10 pb-12 lg:grid-cols-[1fr_20rem] lg:items-start">
         <div>
           <p className="rise text-lg font-semibold text-signal">
             {c.tagline}
@@ -85,6 +86,17 @@ export default async function CaseStudyPage({ params }: Props) {
                   {c.url.replace(/^https?:\/\//, "")}&nbsp;<span aria-hidden="true">↗</span>
                 </a>
               </dd>
+            </div>
+          )}
+          {c.links && (
+            <div>
+              <dt className="text-muted">{L.apps}</dt>
+              {[...new Set(c.links.map((l) => l.group))].map((g) => (
+                <dd key={g ?? "links"} className="mt-1">
+                  {g && <span className="block font-medium">{g}</span>}
+                  <ExtLinks links={c.links!.filter((l) => l.group === g)} className="gap-y-0" />
+                </dd>
+              ))}
             </div>
           )}
         </dl>

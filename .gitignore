@@ -11,3 +11,4 @@ next-env.d.ts
 .vscode
 .shots
 .playwright-mcp
+.claude-flow/

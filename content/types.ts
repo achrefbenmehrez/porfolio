@@ -4,12 +4,18 @@ export type Locale = (typeof locales)[number];
 export const caseSlugs = [
   "realsmile",
   "bookndish",
-  "invoice-processing",
   "smilediag",
+  "data360",
+  "invoice-processing",
   "umrahdeals",
+  "revoluai",
+  "skywings",
+  "compta-air",
   "dgtec",
 ] as const;
 export type CaseSlug = (typeof caseSlugs)[number];
+
+export type ExtLink = { label: string; url: string; /** Optional heading, e.g. the app name. */ group?: string };
 
 export type CaseStudy = {
   slug: CaseSlug;
@@ -19,6 +25,8 @@ export type CaseStudy = {
   context: string;
   period?: string;
   url?: string;
+  /** Extra outbound links, e.g. app store listings. */
+  links?: ExtLink[];
   stack: string[];
   summary: string;
   problem: string;
@@ -37,6 +45,7 @@ export type Job = {
   title: string;
   dates: string;
   points: string[];
+  links?: ExtLink[];
 };
 
 export type Content = {
@@ -69,6 +78,7 @@ export type Content = {
       outcomes: string;
       flow: string;
       visit: string;
+      apps: string;
       back: string;
       next: string;
       product: string;

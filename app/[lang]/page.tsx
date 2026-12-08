@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { alternates, caseSlugs, getContent, type CaseSlug, type Content, type Locale } from "@/content";
 import { site } from "@/content/site";
 import { Section } from "@/components/Section";
+import { ExtLinks } from "@/components/ExtLinks";
 import { Stage, isPortrait, type Img } from "@/components/Stage";
 
 type Props = { params: Promise<{ lang: Locale }> };
@@ -76,6 +77,7 @@ export default async function Home({ params }: Props) {
                   {job.employer} · {job.location}
                 </p>
                 <Points points={job.points} moreLabel={t.ui.more} />
+                <ExtLinks links={job.links} className="mt-2" />
               </div>
             </li>
           ))}
