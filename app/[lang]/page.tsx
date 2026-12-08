@@ -24,7 +24,7 @@ function personJsonLd(t: Content) {
     "@context": "https://schema.org",
     "@type": "Person",
     name: site.name,
-    jobTitle: "Lead Engineer & IT Team Lead",
+    jobTitle: "Full-Stack Engineer",
     worksFor: { "@type": "Organization", name: "Trends Digital" },
     description: t.meta.description,
     url: site.url,

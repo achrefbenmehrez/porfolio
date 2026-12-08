@@ -15,7 +15,7 @@ export type CaseStudy = {
   slug: CaseSlug;
   name: string;
   tagline: string;
-  /** Employer or context, e.g. "Trends Digital" or "Personal product". */
+  /** Employer or context, e.g. "Trends Digital" or "Founder". */
   context: string;
   period?: string;
   url?: string;

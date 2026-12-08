@@ -6,7 +6,7 @@ export const site = {
   name: "Achref Ben Mehrez",
   email: "achrefbenmehrez1@gmail.com",
   location: "Tunis, Tunisia",
-  linkedin: "https://www.linkedin.com/in/achref-ben-mehrez-b5658317a",
+  linkedin: "https://www.linkedin.com/in/achrefbenmehrez",
   github: "https://github.com/achrefbenmehrez",
   // Placeholder paths: drop the PDFs into public/cv/ with these names.
   cv: {

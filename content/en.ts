@@ -3,9 +3,9 @@ import type { Content } from "./types";
 // Every fact below comes from cv.md. Keep titles and dates exactly as written there.
 export const en: Content = {
   meta: {
-    title: "Achref Ben Mehrez · Lead Full-Stack Software Engineer",
+    title: "Achref Ben Mehrez · Full-Stack Engineer",
     description:
-      "Lead full-stack engineer in Tunis. 4+ years and 15+ production platforms for healthcare, data, travel, finance and hospitality clients, built with TypeScript, Next.js, Node.js, Laravel, Python and Flutter.",
+      "Full-stack engineer in Tunis. 4+ years and 15+ production platforms for healthcare, data, travel, finance and hospitality clients, including RealSmile, the clear-aligner platform used by 3,000 doctors.",
   },
   ui: {
     skip: "Skip to content",
@@ -38,16 +38,16 @@ export const en: Content = {
       next: "Next case study",
       product: "Inside the product",
     },
-    contactLead: "Open to full-stack and lead engineering roles. Email is the fastest way to reach me.",
+    contactLead: "Open to full-stack engineering roles. Email is the fastest way to reach me.",
     basedIn: "Based in",
     stackLabel: "Builds with",
     footer: "Built with Next.js, statically generated.",
   },
   hero: {
-    role: "Lead Full-Stack Software Engineer · Web, Mobile, AI, 3D & DevOps",
+    role: "Full-Stack Engineer · Web, Mobile, AI & DevOps",
     summary: [
-      "Lead full-stack engineer with 4+ years and 15+ production platforms delivered for healthcare, data, travel, finance and hospitality clients.",
-      "I lead the engineering team at Trends Digital and own products end to end with TypeScript, Next.js, Node.js, Laravel, Python and Flutter, from architecture, APIs and AI features to the DevOps that keeps them reliable.",
+      "Full-stack engineer with 4+ years and 15+ production platforms delivered for healthcare, data, travel, finance and hospitality clients.",
+      "I architected and built RealSmile, the clear-aligner treatment platform used by 3,000 doctors across France, Tunisia, Morocco, Algeria and other European countries.",
     ],
     focus: ["TypeScript", "Next.js", "Node.js", "Laravel", "Python", "Flutter", "DevOps"],
   },
@@ -66,7 +66,7 @@ export const en: Content = {
       url: "https://realsmile.app",
       stack: ["Next.js", "Node.js", "Prisma", "MySQL", "Redis", "Socket.io", "Flutter", "Google Cloud"],
       summary:
-        "The platform dentists, labs and patients use to run clear-aligner treatments, from the first scan to shipping.",
+        "The platform 3,000 doctors, their labs and their patients use to run clear-aligner treatments, from the first scan to shipping.",
       problem:
         "Dentists needed one place to run aligner treatments end to end, shared with lab technicians, admins, finance, sales and patients.",
       built: [
@@ -78,7 +78,9 @@ export const en: Content = {
       ],
       role: "Lead Engineer & IT Team Lead at Trends Digital. Architected and built the platform.",
       outcomes: [
-        "8 user roles, 3 languages and 5 currencies on a REST API of 350+ endpoints.",
+        "Used by 3,000 doctors across France, Tunisia, Morocco, Algeria and other European countries.",
+        "5,000 patients and almost 8,000 cases.",
+        "8 user roles, 3 languages and 5 currencies.",
         "Updates reach clinics without downtime.",
       ],
       flow: [
@@ -100,7 +102,7 @@ export const en: Content = {
       ],
       name: "BookNDish",
       tagline: "Restaurant operations SaaS",
-      context: "Personal product",
+      context: "Founder",
       url: "https://bookndish.com",
       stack: ["Laravel", "Vue 3", "Inertia", "PostgreSQL", "Redis", "WebSockets", "Docker"],
       summary:
@@ -113,8 +115,9 @@ export const en: Content = {
         "AI menu and invoice scanning, plus adapters for delivery, accounting and hotel systems.",
         "Production-grade DevOps: a GitHub Actions pipeline runs static analysis, the full test suite, payment end-to-end journeys and a performance budget, then ships a Docker image with a pre-deploy database backup, health checks and automatic rollback.",
       ],
-      role: "Designed and built single-handedly.",
+      role: "Founder. Designed and built single-handedly.",
       outcomes: [
+        "In use at 4 venues.",
         "Live at bookndish.com, in 9 languages.",
         "Every release is safe to ship.",
       ],
@@ -260,8 +263,11 @@ export const en: Content = {
       title: "Lead Engineer & IT Team Lead",
       dates: "Aug 2024 – Present",
       points: [
-        "Lead the agency's development team across its client portfolio: choose stacks, set architecture and API contracts, review pull requests, mentor developers and own delivery from scoping to production and operations.",
-        "Architected and built RealSmile; built SmileDiag, Data360 and UmrahDeals.",
+        "Lead the agency's development team across its client portfolio: choose stacks, set architecture and API contracts, review pull requests, mentor 3 developers and own delivery from scoping to production and operations.",
+        "RealSmile: architected and built the clear-aligner platform used by 3,000 doctors, with 5,000 patients and almost 8,000 cases.",
+        "SmileDiag: a planning studio that turns a raw mouth scan into a fabrication-ready aligner plan (Python, FastAPI, PyTorch, Three.js).",
+        "Data360: a workspace where business teams connect their sources (Salesforce, Odoo, Dynamics, Sage, Google Drive), check data quality and publish Snowflake models, reports and dashboards without engineering help (Next.js, TypeScript, Prisma, PostgreSQL, Snowflake).",
+        "UmrahDeals: the platform travel agencies use to sell and run Umrah trips, with AI passport reading and a Puppeteer agent that replaced manual visa data entry.",
         "Delivered Oxfam's gender-equality e-learning platform, a patient-records and booking platform for Clinique la Rose (Fastify, Prisma) and DataSafe, a cloud file-sharing and backup-monitoring service with failure alerts.",
       ],
     },
@@ -271,7 +277,8 @@ export const en: Content = {
       title: "Software Engineer",
       dates: "Dec 2023 – Jun 2024",
       points: [
-        "Built RevoluAI, a multi-tenant AI content SaaS with Stripe subscriptions and team workspaces, and AiGraphy, a Flutter AI photo-editing app with face swap, background removal and automated moderation (Laravel, Flask, Flutter).",
+        "Built RevoluAI, a multi-tenant AI content SaaS used by real users (text, image, video, voice and custom chatbots) with Stripe subscriptions and team workspaces, and AiGraphy, a Flutter AI photo-editing app with face swap, background removal and automated moderation (Laravel, Flask, Flutter).",
+        "RevoluAI custom chatbots: retrieval-augmented generation (RAG) over users' own documents, tool-calling agents, prompt design and answer evaluation, on OpenAI, Claude and Gemini models.",
       ],
     },
     {
@@ -280,8 +287,8 @@ export const en: Content = {
       title: "Freelance Full-Stack Developer",
       dates: "2022 – Present",
       points: [
-        "SkyWings (2025 – 2026): website and back office for a flight school in three languages (PHP, CodeIgniter); cut Total Blocking Time by 93%.",
-        "Compta-Air (2025 – 2026): three-language marketplace where companies hire vetted accountants (Laravel, Docker).",
+        "SkyWings (2025 – 2026): took a flight school's requirements, refined them with the client and built its platform alone from scratch, in three languages (PHP, CodeIgniter): course enrolment, online event payments, seat and attendance tracking and a recruiting Kanban board.",
+        "Compta-Air (2025 – 2026): created solo a three-language marketplace where companies hire vetted accountants (Laravel, Docker): service requests, expert proposals, and milestone sign-off that pays the expert's wallet and issues a signed PDF invoice.",
         "Multi-organization e-learning SaaS (2025): set up and operated the AWS infrastructure of a quiz platform sold to schools and universities.",
         "DGTEC / IT-BAFA (Oct 2022 – Oct 2023): online store for enterprise servers and storage (Laravel, Livewire).",
         "Design-to-code automation (2023): a Python tool that pulls screens from the Figma API and scaffolds a React Native (Expo) project.",
@@ -331,7 +338,7 @@ export const en: Content = {
     },
     {
       group: "AI & 3D",
-      items: ["OpenAI", "Claude", "Gemini", "PyTorch", "TensorFlow Lite", "OCR (PaddleOCR)", "3D mesh processing", "Puppeteer"],
+      items: ["OpenAI", "Claude", "Gemini", "RAG", "LLM agents (tool calling)", "Prompt design", "LLM evaluation", "PyTorch", "TensorFlow Lite", "OCR (PaddleOCR)", "3D mesh processing", "Puppeteer"],
     },
     { group: "AI-assisted development", items: ["Claude Code", "Codex"] },
     {
