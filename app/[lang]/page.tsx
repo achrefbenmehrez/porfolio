@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { alternates: alternates(lang, "/") };
 }
 
-/** First projects get a large staged preview; the rest are compact rows. */
+/** First projects get a large staged preview; the rest are tiles in a two-column grid. */
 const FEATURED = 2;
 /** Experience bullets shown before the "show more" fold. */
 const VISIBLE_POINTS = 3;
@@ -53,15 +53,21 @@ export default async function Home({ params }: Props) {
 
       <Hero lang={lang} t={t} />
 
-      <Section id="work" title={t.ui.sections.work} space="loose">
-        <ol className="space-y-16 lg:space-y-24">
+      <Section
+        id="work"
+        title={t.ui.sections.work}
+        space="loose"
+        layout="wide"
+        lead={t.ui.projectCount.replace("{n}", String(caseSlugs.length))}
+      >
+        <ol className="space-y-20 lg:space-y-28">
           {featured.map((slug) => (
             <FeaturedWork key={slug} lang={lang} t={t} slug={slug} />
           ))}
         </ol>
-        <ol className="mt-16 border-t border-rule lg:mt-24">
+        <ol className="mt-20 grid gap-x-10 gap-y-16 md:grid-cols-2 lg:mt-28">
           {rest.map((slug) => (
-            <WorkRow key={slug} lang={lang} t={t} slug={slug} />
+            <WorkTile key={slug} lang={lang} t={t} slug={slug} />
           ))}
         </ol>
       </Section>
@@ -76,7 +82,7 @@ export default async function Home({ params }: Props) {
                 <p className="mt-0.5 text-muted">
                   {job.employer} · {job.location}
                 </p>
-                <Points points={job.points} moreLabel={t.ui.more} />
+                <Points points={job.points} moreLabel={t.ui.more} lang={lang} t={t} />
                 <ExtLinks links={job.links} className="mt-2" />
               </div>
             </li>
@@ -162,49 +168,86 @@ function FeaturedWork({ lang, t, slug }: WorkProps) {
   );
 }
 
-function WorkRow({ lang, t, slug }: WorkProps) {
+function WorkTile({ lang, t, slug }: WorkProps) {
   const c = t.cases[slug];
   const cover = c.images?.[0];
   return (
-    <li className="border-b border-rule">
-      <a
-        href={`/${lang}/work/${slug}/`}
-        className="group grid gap-x-10 gap-y-4 py-8 sm:grid-cols-[1fr_14rem] lg:grid-cols-[1fr_19rem]"
-      >
-        <span>
-          <span className="block text-xl font-bold tracking-tight sm:text-2xl">
-            <span className="decoration-signal decoration-2 underline-offset-[6px] group-hover:underline">{c.name}</span>
-            <span className="font-semibold text-muted"> · {c.tagline}</span>
-            <span aria-hidden="true" className="ml-2 inline-block text-signal transition-transform duration-300 group-hover:translate-x-1">
-              →
-            </span>
+    <li>
+      <a href={`/${lang}/work/${slug}/`} className="group block">
+        <div className="aspect-[16/10] overflow-hidden rounded-xl border border-rule bg-paper-2">
+          {cover ? (
+            <img
+              src={thumb(cover.src)}
+              srcSet={`${thumb(cover.src)} 640w, ${cover.src} ${cover.width}w`}
+              sizes="(min-width: 1280px) 600px, (min-width: 768px) 46vw, 92vw"
+              alt=""
+              width={640}
+              height={Math.round((640 * cover.height) / cover.width)}
+              loading="lazy"
+              decoding="async"
+              className="shot h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+            />
+          ) : (
+            <FlowTile steps={c.flow ?? []} />
+          )}
+        </div>
+        <h3 className="mt-5 text-xl font-bold tracking-tight sm:text-2xl">
+          <span className="decoration-signal decoration-2 underline-offset-[6px] group-hover:underline">{c.name}</span>
+          <span aria-hidden="true" className="ml-2 inline-block text-signal transition-transform duration-300 group-hover:translate-x-1">
+            →
           </span>
-          <span className="mt-2 block max-w-[62ch] text-muted">{c.summary}</span>
-          <span className="mt-3 block font-medium">{c.outcomes[0]}</span>
-          <span className="mt-2 block font-mono text-xs leading-relaxed text-muted">{c.stack.slice(0, 5).join(" · ")}</span>
-        </span>
-        {cover && (
-          <img
-            src={thumb(cover.src)}
-            alt=""
-            width={640}
-            height={Math.round((640 * cover.height) / cover.width)}
-            loading="lazy"
-            decoding="async"
-            className="shot aspect-[16/10] w-full rounded-lg border border-rule bg-paper-2 object-cover object-top transition-transform duration-500 ease-out group-hover:-translate-y-1"
-          />
-        )}
+        </h3>
+        <p className="mt-0.5 font-semibold text-muted">{c.tagline}</p>
+        <p className="mt-3 max-w-[56ch] leading-relaxed text-muted">{c.summary}</p>
+        <p className="mt-3 font-medium">{c.outcomes[0]}</p>
+        <p className="mt-2 font-mono text-xs leading-relaxed text-muted">{c.stack.slice(0, 5).join(" · ")}</p>
       </a>
     </li>
   );
 }
 
-function Points({ points, moreLabel }: { points: string[]; moreLabel: string }) {
+/** Stand-in visual for projects with no public screenshots: the workflow itself, as described in the CV. */
+function FlowTile({ steps }: { steps: string[] }) {
+  return (
+    <ol aria-hidden="true" className="flex h-full flex-col justify-center gap-[clamp(0.35rem,1.2vw,0.8rem)] bg-wash px-[8%]">
+      {steps.map((step, i) => (
+        <li key={step} className="flex items-baseline gap-3 text-[clamp(0.9rem,1.5vw,1.15rem)] font-semibold leading-snug">
+          <span className="w-5 shrink-0 text-sm tabular-nums text-signal">{i + 1}</span>
+          <span className="line-clamp-2">{step}</span>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** "RealSmile: did X" -> bold lead, linked to its case study when one exists. */
+function PointText({ text, lang, t }: { text: string; lang: Locale; t: Content }) {
+  const m = text.match(/^([^:]{2,48}?)\s?:\s(.*)$/s);
+  if (!m) return <>{text}</>;
+  const [, lead, body] = m;
+  const slug = caseSlugs.find((k) => lead.includes(t.cases[k].name));
+  const label = <strong className="font-semibold text-ink">{lead}</strong>;
+  return (
+    <>
+      {slug ? (
+        <a href={`/${lang}/work/${slug}/`} className="underline decoration-signal decoration-1 underline-offset-4 hover:decoration-2">
+          {label}
+        </a>
+      ) : (
+        label
+      )}
+      {": "}
+      {body}
+    </>
+  );
+}
+
+function Points({ points, moreLabel, lang, t }: { points: string[]; moreLabel: string; lang: Locale; t: Content }) {
   const shown = points.slice(0, VISIBLE_POINTS);
   const hidden = points.slice(VISIBLE_POINTS);
   const item = (p: string) => (
     <li key={p} className="relative pl-5 before:absolute before:left-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-signal">
-      {p}
+      <PointText text={p} lang={lang} t={t} />
     </li>
   );
   return (
@@ -229,7 +272,7 @@ function Points({ points, moreLabel }: { points: string[]; moreLabel: string }) 
 function Hero({ lang, t }: { lang: Locale; t: Content }) {
   const [role, scope] = t.hero.role.split(" · ");
   return (
-    <section aria-labelledby="hero-title" className="mx-auto max-w-7xl px-5 pb-10 pt-8 sm:px-8 sm:pt-12 lg:pb-14 lg:pt-16">
+    <section aria-labelledby="hero-title" className="mx-auto max-w-7xl px-5 pb-6 pt-8 sm:px-8 sm:pt-12 lg:pb-8 lg:pt-14">
       <h1 id="hero-title" className="rise text-[clamp(2.9rem,8vw,6.5rem)] font-bold leading-[0.92] tracking-[-0.045em]">
         Achref Ben Mehrez
       </h1>
@@ -238,7 +281,7 @@ function Hero({ lang, t }: { lang: Locale; t: Content }) {
         {scope && <span className="text-signal"> · {scope}</span>}
       </p>
 
-      <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_20rem] lg:gap-16">
+      <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_24rem] lg:gap-16">
         <div className="rise [animation-delay:120ms]">
           <div className="max-w-[60ch] space-y-3 text-lg leading-relaxed">
             <p>{t.hero.summary[0]}</p>
@@ -261,35 +304,17 @@ function Hero({ lang, t }: { lang: Locale; t: Content }) {
           </div>
         </div>
 
-        <dl className="rise grid content-start gap-4 border-t border-ink pt-4 text-sm [animation-delay:180ms] sm:grid-cols-2 lg:grid-cols-1">
-          <div>
-            <dt className="text-muted">{t.ui.basedIn}</dt>
-            <dd className="font-medium">{t.experience[0].location}</dd>
-          </div>
-          <div>
-            <dt className="text-muted">Email</dt>
-            <dd>
-              <a
-                href={`mailto:${site.email}`}
-                className="inline-flex min-h-11 items-center break-all font-medium underline decoration-signal decoration-2 underline-offset-4"
-              >
-                {site.email}
-              </a>
-            </dd>
-          </div>
-          <div className="sm:col-span-2 lg:col-span-1">
-            <dt className="text-muted">{t.ui.stackLabel}</dt>
-            <dd>
-              <ul className="mt-1.5 flex flex-wrap gap-1.5">
-                {t.hero.focus.map((f) => (
-                  <li key={f} className="rounded-full border border-rule px-2.5 py-0.5 font-mono text-xs">
-                    {f}
-                  </li>
-                ))}
-              </ul>
-            </dd>
-          </div>
-        </dl>
+        <div className="rise [animation-delay:180ms]">
+          <h2 className="border-t border-ink pt-3 text-sm font-semibold">{t.hero.now.label}</h2>
+          <ul className="mt-1 divide-y divide-rule">
+            {t.hero.now.items.map((item) => (
+              <li key={item} className="py-2.5 leading-snug">
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 font-mono text-xs leading-relaxed text-muted">{t.hero.focus.join(" · ")}</p>
+        </div>
       </div>
     </section>
   );

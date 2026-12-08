@@ -67,6 +67,7 @@ export type Content = {
       contact: string;
     };
     readCase: string;
+    projectCount: string;
     /** "{n}" is replaced by the number of hidden items. */
     more: string;
     cv: string;
@@ -84,11 +85,15 @@ export type Content = {
       product: string;
     };
     contactLead: string;
-    basedIn: string;
-    stackLabel: string;
     footer: string;
   };
-  hero: { role: string; summary: [string, string]; focus: string[] };
+  hero: {
+    role: string;
+    summary: [string, string];
+    focus: string[];
+    /** Short, CV-backed facts shown next to the intro. */
+    now: { label: string; items: string[] };
+  };
   cases: Record<CaseSlug, CaseStudy>;
   experience: Job[];
   skills: { group: string; items: string[] }[];

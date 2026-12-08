@@ -25,6 +25,7 @@ export const fr: Content = {
       contact: "Contact",
     },
     readCase: "Lire l'étude de cas",
+    projectCount: "{n} projets, chacun avec son étude de cas.",
     more: "Voir {n} de plus",
     cv: "CV",
     caseLabels: {
@@ -42,8 +43,6 @@ export const fr: Content = {
     },
     contactLead:
       "Ouvert aux postes d'ingénieur full-stack. L'e-mail est le moyen le plus rapide de me joindre.",
-    basedIn: "Basé à",
-    stackLabel: "Technologies",
     footer: "Construit avec Next.js, généré statiquement.",
   },
   hero: {
@@ -53,6 +52,15 @@ export const fr: Content = {
       "J'ai conçu l'architecture et développé RealSmile, la plateforme de traitement par aligneurs utilisée par 3 000 médecins en France, en Tunisie, au Maroc, en Algérie et dans d'autres pays européens.",
     ],
     focus: ["TypeScript", "Next.js", "Node.js", "Laravel", "Python", "Flutter", "DevOps"],
+    now: {
+      label: "En ce moment",
+      items: [
+        "Lead Engineer & IT Team Lead chez Trends Digital, j'accompagne 3 développeurs",
+        "RealSmile : 3 000 médecins, 5 000 patients, près de 8 000 cas",
+        "Fondateur de BookNDish, utilisé dans 4 établissements",
+        "Tunis, Tunisie · anglais C1 · français B2",
+      ],
+    },
   },
   cases: {
     realsmile: {

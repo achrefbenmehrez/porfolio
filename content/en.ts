@@ -24,6 +24,7 @@ export const en: Content = {
       contact: "Contact",
     },
     readCase: "Read case study",
+    projectCount: "{n} projects, each with its own case study.",
     more: "Show {n} more",
     cv: "CV",
     caseLabels: {
@@ -40,8 +41,6 @@ export const en: Content = {
       product: "Inside the product",
     },
     contactLead: "Open to full-stack engineering roles. Email is the fastest way to reach me.",
-    basedIn: "Based in",
-    stackLabel: "Builds with",
     footer: "Built with Next.js, statically generated.",
   },
   hero: {
@@ -51,6 +50,15 @@ export const en: Content = {
       "I architected and built RealSmile, the clear-aligner treatment platform used by 3,000 doctors across France, Tunisia, Morocco, Algeria and other European countries.",
     ],
     focus: ["TypeScript", "Next.js", "Node.js", "Laravel", "Python", "Flutter", "DevOps"],
+    now: {
+      label: "Right now",
+      items: [
+        "Lead Engineer & IT Team Lead at Trends Digital, mentoring 3 developers",
+        "RealSmile: 3,000 doctors, 5,000 patients, almost 8,000 cases",
+        "Founder of BookNDish, in use at 4 venues",
+        "Tunis, Tunisia · English C1 · French B2",
+      ],
+    },
   },
   cases: {
     realsmile: {
