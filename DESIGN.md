@@ -162,6 +162,7 @@ Flat by default. Depth comes from tonal layers (paper, paper-2, wash) and hairli
 - Wash ground, 16px radius, 20–48px padding. A desktop shot plus an overlapping phone shot, or two phone shots side by side. Images are capped at their natural width.
 
 ### Work tiles
+- Feature blocks on case pages alternate caption left/right on large screens; outcomes come straight after the problem.
 - 16:10 image window, 12px radius, hairline border, image anchored to the top. Below: name with a vermilion arrow, tagline, summary, one outcome, stack. Projects without screenshots show their CV workflow as a numbered list on wash instead of an empty box.
 
 ### Lists and timelines

@@ -115,6 +115,15 @@ export default async function CaseStudyPage({ params }: Props) {
           {c.problem}
         </p>
 
+        <h2 className={label}>{L.outcomes}</h2>
+        <ul className="mb-6 divide-y divide-rule border-y border-rule lg:mb-0">
+          {c.outcomes.map((o) => (
+            <li key={o} className="py-4 text-xl font-semibold tracking-tight sm:text-2xl">
+              {o}
+            </li>
+          ))}
+        </ul>
+
         {c.flow && (
           <>
             <h2 className={label}>{L.flow}</h2>
@@ -141,14 +150,6 @@ export default async function CaseStudyPage({ params }: Props) {
           ))}
         </ul>
 
-        <h2 className={label}>{L.outcomes}</h2>
-        <ul className="divide-y divide-rule border-y border-rule">
-          {c.outcomes.map((o) => (
-            <li key={o} className="py-4 text-xl font-semibold tracking-tight sm:text-2xl">
-              {o}
-            </li>
-          ))}
-        </ul>
       </div>
 
       {features.length > 0 && (
@@ -157,9 +158,12 @@ export default async function CaseStudyPage({ params }: Props) {
             {L.product}
           </h2>
           <div className="mt-12 space-y-20 lg:space-y-28">
-            {groupFeatures(features).map((group) => (
-              <figure key={group[0].src} className="grid gap-6 lg:grid-cols-[15rem_1fr] lg:gap-12">
-                <figcaption className="space-y-5 lg:pt-2">
+            {groupFeatures(features).map((group, i) => (
+              <figure
+                key={group[0].src}
+                className={`grid gap-6 lg:gap-12 ${i % 2 ? "lg:grid-cols-[1fr_15rem]" : "lg:grid-cols-[15rem_1fr]"}`}
+              >
+                <figcaption className={`space-y-5 lg:pt-2 ${i % 2 ? "lg:order-2" : ""}`}>
                   {group.map((img) => (
                     <div key={img.src}>
                       {img.title && <h3 className="text-xl font-semibold tracking-tight">{img.title}</h3>}
