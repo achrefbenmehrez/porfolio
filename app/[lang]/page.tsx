@@ -302,18 +302,18 @@ function Hero({ lang, t }: { lang: Locale; t: Content }) {
               {t.ui.downloadCv}
             </a>
           </div>
+          <p className="mt-6 font-mono text-xs leading-relaxed text-muted">{t.hero.focus.join(" · ")}</p>
         </div>
 
-        <div className="rise [animation-delay:180ms]">
-          <h2 className="border-t border-ink pt-3 text-sm font-semibold">{t.hero.now.label}</h2>
-          <ul className="mt-1 divide-y divide-rule">
+        <div className="rise on-signal self-start rounded-2xl bg-signal p-6 text-on-signal [animation-delay:180ms] sm:p-7">
+          <h2 className="text-sm font-semibold">{t.hero.now.label}</h2>
+          <ul className="mt-2 divide-y divide-on-signal/25">
             {t.hero.now.items.map((item) => (
-              <li key={item} className="py-2.5 leading-snug">
+              <li key={item} className="py-2.5 text-[1.05rem] font-medium leading-snug">
                 {item}
               </li>
             ))}
           </ul>
-          <p className="mt-3 font-mono text-xs leading-relaxed text-muted">{t.hero.focus.join(" · ")}</p>
         </div>
       </div>
     </section>
