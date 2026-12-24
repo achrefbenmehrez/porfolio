@@ -33,7 +33,7 @@ function personJsonLd(t: Content) {
     address: { "@type": "PostalAddress", addressLocality: "Tunis", addressCountry: "TN" },
     sameAs: [site.linkedin, site.github],
     alumniOf: t.education.map((e) => ({ "@type": "EducationalOrganization", name: e.school })),
-    knowsLanguage: ["ar", "en", "fr", "es", "de"],
+    knowsLanguage: ["ar", "en", "fr"],
     knowsAbout: t.hero.focus,
   };
 }
@@ -349,6 +349,11 @@ function Contact({ lang, t }: { lang: Locale; t: Content }) {
           <li>
             <a href={site.cv[lang]} download className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
               {t.ui.downloadCv}
+            </a>
+          </li>
+          <li>
+            <a href={site.aiCv} download className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
+              {t.ui.downloadAiCv}
             </a>
           </li>
         </ul>

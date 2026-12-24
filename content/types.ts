@@ -57,6 +57,7 @@ export type Content = {
     languageName: string;
     switchTo: string;
     downloadCv: string;
+    downloadAiCv: string;
     contactMe: string;
     sections: {
       work: string;
