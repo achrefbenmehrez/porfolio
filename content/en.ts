@@ -685,7 +685,7 @@ export const en: Content = {
       ],
     },
     {
-      employer: "Self-employed (Upwork and client projects)",
+      employer: "Freelance",
       location: "Remote",
       title: "Freelance Full-Stack Developer",
       dates: "2022 – Present",
