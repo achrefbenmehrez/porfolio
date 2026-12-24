@@ -429,7 +429,7 @@ export const fr: Content = {
       "slug": "construix-ai",
       "name": "CONSTRUIX AI",
       "tagline": "Contrôle qualité des maquettes BIM IFC",
-      "context": "Freelance · prototype",
+      "context": "Freelance",
       "period": "2026",
       "stack": [],
       "summary": "Un outil web qui contrôle les maquettes BIM IFC, avec score de qualité, visualiseur 3D des défauts, détection des conflits et un assistant IA optionnel.",
@@ -440,9 +440,9 @@ export const fr: Content = {
         "La détection des conflits entre deux maquettes, par exemple fluides contre structure.",
         "Un assistant IA optionnel."
       ],
-      "role": "Développé seul (prototype).",
+      "role": "Développé seul.",
       "outcomes": [
-        "Un prototype fonctionnel dans le navigateur."
+        "Fonctionne dans le navigateur : on importe une maquette et on obtient son score, ses défauts et ses conflits."
       ],
       "flow": [
         "Import d'une maquette IFC",
@@ -698,7 +698,7 @@ export const fr: Content = {
         "CEO-IT (2025) : développé seul une plateforme pour un cabinet comptable virtuel, avec portail client, simulateur de salaire et assistant comptable IA.",
         "LayeqPlus, Arabie saoudite (2024) : développé avec l'équipe un portail où les entreprises organisent les bilans de santé de leurs employés, avec import de fichiers, paiement en ligne et rendez-vous créés dans le système du laboratoire sans ressaisie (Laravel, MySQL).",
         "SaaS e-learning multi-organisations (2025) : mise en place et exploitation de l'infrastructure AWS d'une plateforme de quiz vendue aux écoles et universités : VPC, EC2 Auto Scaling, répartition de charge, Lambda, API Gateway, RDS, Aurora, DynamoDB, S3, CloudFront, SQS, IAM et CloudWatch.",
-        "CONSTRUIX AI (2026, prototype) : développé seul un outil web qui contrôle les maquettes BIM IFC, avec score de qualité, visualiseur 3D des défauts, détection des conflits et un assistant IA optionnel.",
+        "CONSTRUIX AI (2026) : développé seul un outil web qui contrôle les maquettes BIM IFC, avec score de qualité, visualiseur 3D des défauts, détection des conflits et un assistant IA optionnel.",
         "DGTEC / IT-BAFA (2022 – 2023) : arrivé comme stagiaire puis retenu en freelance ; développé une boutique en ligne de serveurs et de stockage d'entreprise avec devis et configurateur de produits (Laravel, Livewire).",
         "Automatisation design-vers-code (2023) : un outil Python qui récupère les écrans via l'API Figma et génère un projet React Native (Expo), transformant la mise en place manuelle d'une application en script reproductible.",
         "Estateably, TestBox et Lumious (2022 – 2023) : travaillé au sein de l'équipe d'Estateably sur sa plateforme d'administration de successions, puis sur le site de TestBox, et connecté le paiement Stripe au pipeline automatisé de Lumious.",

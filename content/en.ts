@@ -427,7 +427,7 @@ export const en: Content = {
       "slug": "construix-ai",
       "name": "CONSTRUIX AI",
       "tagline": "IFC building model quality control",
-      "context": "Freelance · prototype",
+      "context": "Freelance",
       "period": "2026",
       "stack": [],
       "summary": "A browser tool that checks IFC building models, with a quality score, 3D defect viewer, clash detection and an optional AI assistant.",
@@ -438,9 +438,9 @@ export const en: Content = {
         "Clash detection between two models, for example plumbing against structure.",
         "An optional AI assistant."
       ],
-      "role": "Built alone (prototype).",
+      "role": "Built alone.",
       "outcomes": [
-        "A working prototype in the browser."
+        "Runs in the browser: upload a model and get its score, defects and clashes."
       ],
       "flow": [
         "Upload an IFC model",
@@ -695,7 +695,7 @@ export const en: Content = {
         "CEO-IT (2025): built alone a platform for a virtual accounting firm, with a client portal, salary simulator and AI accounting assistant.",
         "LayeqPlus, Saudi Arabia (2024): built with the team a portal where companies organise employee health checks, with file import, online payment and appointments created in the lab system with no re-keying (Laravel, MySQL).",
         "Multi-organization e-learning SaaS (2025): set up and operated the AWS infrastructure of a quiz platform sold to schools and universities: VPC, EC2 Auto Scaling, load balancing, Lambda, API Gateway, RDS, Aurora, DynamoDB, S3, CloudFront, SQS, IAM and CloudWatch.",
-        "CONSTRUIX AI (2026, prototype): built alone a browser tool that checks IFC building models, with a quality score, 3D defect viewer, clash detection and an optional AI assistant.",
+        "CONSTRUIX AI (2026): built alone a browser tool that checks IFC building models, with a quality score, 3D defect viewer, clash detection and an optional AI assistant.",
         "DGTEC / IT-BAFA (2022 – 2023): joined as an intern and was retained as a freelancer; built an online store for enterprise servers and storage with quotations and a product configurator (Laravel, Livewire).",
         "Design-to-code automation (2023): a Python tool that pulls screens from the Figma API and scaffolds a React Native (Expo) project, turning manual app setup into a repeatable script.",
         "Estateably, TestBox and Lumious (2022 – 2023): worked inside Estateably's team on its estate-administration platform, then on TestBox's website, and connected Stripe checkout to Lumious's automated pipeline.",
