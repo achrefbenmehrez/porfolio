@@ -13,6 +13,9 @@ export const site = {
     en: "/cv/Achref-Ben-Mehrez-CV-EN.pdf",
     fr: "/cv/Achref-Ben-Mehrez-CV-FR.pdf",
   } satisfies Record<Locale, string>,
-  /** English only: the AI-focused version of the CV. */
-  aiCv: "/cv/Achref-Ben-Mehrez-CV-AI-Engineer.pdf",
+  /** The AI-focused version of the CV. */
+  aiCv: {
+    en: "/cv/Achref-Ben-Mehrez-CV-AI-Engineer.pdf",
+    fr: "/cv/Achref-Ben-Mehrez-CV-AI-Engineer-FR.pdf",
+  } satisfies Record<Locale, string>,
 } as const;

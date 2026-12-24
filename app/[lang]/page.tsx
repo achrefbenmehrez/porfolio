@@ -26,14 +26,14 @@ function personJsonLd(t: Content) {
     "@type": "Person",
     name: site.name,
     jobTitle: "Full-Stack Engineer",
-    worksFor: { "@type": "Organization", name: "Trends Digital" },
+    worksFor: { "@type": "Organization", name: "Trends Company" },
     description: t.meta.description,
     url: site.url,
     email: `mailto:${site.email}`,
     address: { "@type": "PostalAddress", addressLocality: "Tunis", addressCountry: "TN" },
     sameAs: [site.linkedin, site.github],
     alumniOf: t.education.map((e) => ({ "@type": "EducationalOrganization", name: e.school })),
-    knowsLanguage: ["ar", "en", "fr"],
+    knowsLanguage: ["ar", "en", "fr", "es", "de"],
     knowsAbout: t.hero.focus,
   };
 }
@@ -352,7 +352,7 @@ function Contact({ lang, t }: { lang: Locale; t: Content }) {
             </a>
           </li>
           <li>
-            <a href={site.aiCv} download className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
+            <a href={site.aiCv[lang]} download className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
               {t.ui.downloadAiCv}
             </a>
           </li>

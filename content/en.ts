@@ -41,20 +41,20 @@ export const en: Content = {
       next: "Next case study",
       product: "Inside the product",
     },
-    contactLead: "Open to full-stack engineering roles. Email is the fastest way to reach me.",
+    contactLead: "Open to full-stack and applied AI engineering roles. Email is the fastest way to reach me.",
     footer: "Built with Next.js, statically generated.",
   },
   hero: {
     role: "Full-Stack Engineer · TypeScript, React, Node.js, Laravel, Python",
     summary: [
-      "Full-stack engineer with 4+ years of experience building and running production software for healthcare, travel, finance and hospitality.",
-      "I architected RealSmile, the clear-aligner platform 3,000 doctors use, and founded BookNDish, a restaurant SaaS used by multiple venues. I own products end to end, from architecture and payments to AI features, releases and monitoring.",
+      "Full-stack engineer with 4+ years of experience designing, building and running web and mobile platforms in healthcare, finance, travel and hospitality, from architecture, data modeling and API design to interfaces, payments, integrations, cloud deployment, security and monitoring.",
+      "I turn business requirements and slow manual processes into scalable products. This work has scaled a healthcare platform to 3,000 doctors, reached 98% field accuracy in AI document extraction, and cut manual data entry from an hour or more to a couple of minutes.",
     ],
     focus: ["TypeScript", "React", "Node.js", "Laravel", "Python", "Flutter", "LLMs", "DevOps"],
     now: {
       label: "Right now",
       items: [
-        "Lead Engineer & IT Team Lead at Trends Digital, mentoring 3 developers",
+        "Applied AI & Full-Stack Engineer at Trends Company, mentoring 3 developers",
         "RealSmile: 3,000 doctors, 5,000 patients, almost 8,000 cases",
         "Founder of BookNDish, used by multiple venues",
         "Tunis, Tunisia · English C1 · French B2",
@@ -77,7 +77,7 @@ export const en: Content = {
       ],
       name: "RealSmile",
       tagline: "Clear-aligner treatment platform",
-      context: "Trends Digital",
+      context: "Trends Company",
       url: "https://realsmile.app",
       links: [
         { group: "Realsmile (admin)", label: "Google Play", url: "https://play.google.com/store/apps/details?id=fr.realsmileapp.app" },
@@ -98,7 +98,7 @@ export const en: Content = {
         "Releases automated with GitHub Actions: every change is tested and checked against the database, then deployed to Google Cloud with health checks and automatic rollback. Daily backups with restore tests, alerting and centralised logging.",
         "Operations: Grafana dashboards and Prometheus alerts, server hardening (firewall, fail2ban, rate limiting).",
       ],
-      role: "Lead Engineer & IT Team Lead at Trends Digital. Architected and built the platform.",
+      role: "Applied AI & Full-Stack Engineer at Trends Company. Architected and built the platform.",
       outcomes: [
         "Used by 3,000 doctors across France, Tunisia, Morocco, Algeria and other European countries.",
         "5,000 patients and almost 8,000 cases.",
@@ -125,6 +125,7 @@ export const en: Content = {
       name: "BookNDish",
       tagline: "Restaurant operations SaaS",
       context: "Founder",
+      period: "2026 – Present",
       url: "https://bookndish.com",
       stack: ["Laravel", "Vue 3", "Inertia", "PostgreSQL", "Redis", "WebSockets", "Docker"],
       summary:
@@ -166,7 +167,8 @@ export const en: Content = {
       name: "Awraqo",
       tagline: "AI invoice processing for accounting firms",
       links: [{ label: "Public demo on GitHub (synthetic data)", url: "https://github.com/achrefbenmehrez/invoice-pipeline-demo" }],
-      context: "Personal project",
+      context: "Freelance",
+      period: "2026 – Present",
       stack: ["FastAPI", "Celery", "PaddleOCR", "Next.js", "PostgreSQL", "Redis", "Docker"],
       summary:
         "A multi-tenant platform that reads invoices, checks them, matches bank statements and exports ready-to-post entries for accounting firms.",
@@ -200,7 +202,7 @@ export const en: Content = {
       ],
       name: "SmileDiag",
       tagline: "3D orthodontic planning SaaS",
-      context: "Trends Digital · first customer: RealSmile",
+      context: "Trends Company · first customer: RealSmile",
       stack: ["Python", "FastAPI", "PyTorch", "Next.js", "Three.js", "PostgreSQL", "Docker"],
       summary:
         "A planning studio that turns a raw mouth scan into a fabrication-ready aligner plan.",
@@ -212,7 +214,7 @@ export const en: Content = {
         "A Windows desktop edition (PySide6, VTK).",
         "Deployment on a Linux server with Docker Compose (HTTPS proxy, API, CPU and GPU workers, scheduler, database), firewall, health-check monitoring and nightly off-site backups.",
       ],
-      role: "Lead Engineer & IT Team Lead at Trends Digital. Built the planning studio and its deployment.",
+      role: "Applied AI & Full-Stack Engineer at Trends Company. Built the planning studio and its deployment.",
       outcomes: [
         "Dentists approve plans without leaving RealSmile.",
         "The service recovers without manual work.",
@@ -229,7 +231,7 @@ export const en: Content = {
       slug: "umrahdeals",
       name: "UmrahDeals",
       tagline: "AI-powered visa automation and travel platform",
-      context: "Trends Digital",
+      context: "Trends Company",
       stack: ["Next.js", "Node.js", "Prisma", "MySQL", "Puppeteer", "Socket.io", "OpenAI", "Flutter"],
       summary:
         "The platform travel agencies use to sell and run Umrah trips, with the visa paperwork automated.",
@@ -239,7 +241,7 @@ export const en: Content = {
         "The platform agencies use to sell and run Umrah trips: packages with Makkah and Madinah hotel stays, bookings with online payments, bed-level room assignment and visa documents, with traveller self-booking.",
         "Visa automation: AI passport reading fills traveller records, and a Puppeteer agent with a Chrome extension enters contracts, hotel agreements and packages into the Nusuk portal with live progress.",
       ],
-      role: "Lead Engineer & IT Team Lead at Trends Digital. Created the platform.",
+      role: "Applied AI & Full-Stack Engineer at Trends Company. Created the platform.",
       outcomes: ["Entering a traveller takes a couple of minutes instead of an hour or more.", "Manual data entry into Nusuk replaced by automation."],
       flow: [
         "AI reads the passport",
@@ -252,7 +254,7 @@ export const en: Content = {
       slug: "data360",
       name: "Data360",
       tagline: "Self-service data quality and reporting platform",
-      context: "Trends Digital · team project",
+      context: "Trends Company",
       url: "https://datalab360.io",
       stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Snowflake", "Vercel", "GitLab CI/CD"],
       summary:
@@ -265,7 +267,7 @@ export const en: Content = {
         "A job engine with retries and idempotent scheduling for refreshes, quality checks and report delivery, running as an auto-scaling container.",
         "Read-only Snowflake roles, alerts and cost tracking (FinOps) with budgets; GitLab CI/CD pipelines, and every push validated against a fresh database before it goes live.",
       ],
-      role: "Lead Engineer & IT Team Lead at Trends Digital. Built it as part of the team.",
+      role: "Applied AI & Full-Stack Engineer at Trends Company. Built it as part of the team.",
       outcomes: [
         "Business teams publish reports and dashboards without engineering help.",
         "Every change can be traced from source to report and rolled back.",
@@ -286,7 +288,7 @@ export const en: Content = {
       slug: "revoluai",
       name: "RevoluAI",
       tagline: "Multi-tenant AI content SaaS",
-      context: "Trends Digital · Engineering capstone",
+      context: "Trends Company · Internship",
       period: "Dec 2023 – Jun 2024",
       stack: ["Laravel", "Flask", "OpenAI", "Claude", "Gemini", "Stripe", "Flutter"],
       summary:
@@ -297,7 +299,7 @@ export const en: Content = {
         "Custom chatbots: retrieval-augmented generation (RAG) over users' own documents, tool-calling agents, prompt design and answer evaluation, on OpenAI, Claude and Gemini models.",
         "AiGraphy, a Flutter AI photo-editing app with face swap, background removal and automated moderation.",
       ],
-      role: "Software Engineer, engineering capstone at Trends Digital. Built RevoluAI and AiGraphy.",
+      role: "Software Engineering Intern at Trends Company (final-year project). Built RevoluAI and AiGraphy.",
       outcomes: ["Used by real users.", "Chatbots answer from each user's own documents."],
       flow: ["User uploads documents", "Retrieval finds the relevant passages", "Agent calls tools when needed", "Model answers", "Answers evaluated"],
     },
@@ -668,16 +670,16 @@ export const en: Content = {
   },
   experience: [
     {
-      employer: "Trends Digital",
+      employer: "Trends Company",
       location: "Tunis, Tunisia",
-      title: "Lead Engineer & IT Team Lead",
+      title: "Applied AI & Full-Stack Engineer",
       dates: "Aug 2024 – Present",
       points: [
         "Lead the agency's development team across its client portfolio: choose stacks, set architecture and API contracts, review pull requests and mentor 3 developers.",
         "RealSmile: architected and built the clear-aligner platform 3,000 doctors use across France, other European countries, Tunisia, Morocco and Algeria, with 5,000 patients and almost 8,000 cases; 8 user roles, 3 languages, 5 currencies and a Flutter patient app.",
         "UmrahDeals: automated the visa workflow, so entering a traveller takes a couple of minutes instead of an hour or more, with AI passport reading and a Puppeteer agent for the Saudi Nusuk portal.",
         "SmileDiag: a planning studio that turns a raw mouth scan into a fabrication-ready aligner plan, with neural tooth segmentation, automatic staging, and collision and bite analysis (Python, FastAPI, PyTorch, Three.js).",
-        "Data360 (team project): built, as part of the team, a workspace where business teams connect Salesforce, Odoo, Dynamics, Sage and Google Drive, check data quality and publish Snowflake models and reports without engineering help.",
+        "Data360: built with the team a workspace where business teams connect Salesforce, Odoo, Dynamics, Sage and Google Drive, check data quality and publish Snowflake models and reports without engineering help.",
         "Own delivery from scoping to production and operations, with Grafana dashboards, Prometheus alerts, server hardening and tested backups.",
         "Also delivered Oxfam's gender-equality e-learning platform, a patient-records and booking platform for Clinique la Rose (Fastify, Prisma) and DataSafe, a cloud backup-monitoring service.",
       ],
@@ -688,16 +690,18 @@ export const en: Content = {
       title: "Freelance Full-Stack Developer",
       dates: "2022 – Present",
       points: [
-        "Al Arab Labs, Saudi Arabia (2024): built with the team the lab test booking platform and laboratory back office of a network in five cities, with automatic submissions to the HESN national health system, three payment providers and QR-verifiable results (PHP, Lumen, MySQL).",
+        "BookNDish, founder (2026 – Present): designed and built single-handedly a multi-tenant restaurant SaaS in 9 languages, used by multiple venues, that replaces paper menus, phone orders and a separate till (Laravel, Vue 3, PostgreSQL, Redis, WebSockets, Docker).",
+        "Awraqo (2026 – Present): built alone an AI invoice processing platform for accounting firms, with 98% field accuracy on a 46-page benchmark and reading time cut from 25–33 s to 5.5 s per page on plain CPU (Python, FastAPI, PaddleOCR, Celery, PostgreSQL, Next.js).",
         "Finova (2026): built alone a practice-management platform for Tunisian accounting firms: client portal, tax calendar and filings, payroll, guided year-end and a Windows scanner app.",
+        "CONSTRUIX AI (2026): built alone a browser tool that checks IFC building models, with a quality score, 3D defect viewer, clash detection and an optional AI assistant.",
         "SkyWings (2025 – 2026): designed and delivered solo, from the client's requirements, the website and back office an aviation training centre runs on: course enrolment, event payments (Stripe, PayPal), attendance and recruitment, in three languages (PHP, CodeIgniter).",
         "Compta-Air (2025 – 2026): created solo a three-language marketplace where companies hire vetted accountants: each milestone the client signs off pays the expert's wallet and issues a signed PDF invoice (Laravel, Docker).",
         "CEO-IT (2025): built alone a platform for a virtual accounting firm, with a client portal, salary simulator and AI accounting assistant.",
-        "LayeqPlus, Saudi Arabia (2024): built with the team a portal where companies organise employee health checks, with file import, online payment and appointments created in the lab system with no re-keying (Laravel, MySQL).",
         "Multi-organization e-learning SaaS (2025): set up and operated the AWS infrastructure of a quiz platform sold to schools and universities: VPC, EC2 Auto Scaling, load balancing, Lambda, API Gateway, RDS, Aurora, DynamoDB, S3, CloudFront, SQS, IAM and CloudWatch.",
-        "CONSTRUIX AI (2026): built alone a browser tool that checks IFC building models, with a quality score, 3D defect viewer, clash detection and an optional AI assistant.",
-        "DGTEC / IT-BAFA (2022 – 2023): joined as an intern and was retained as a freelancer; built an online store for enterprise servers and storage with quotations and a product configurator (Laravel, Livewire).",
+        "Al Arab Labs, Saudi Arabia (2024): built with the team the lab test booking platform and laboratory back office of a network in five cities, with automatic submissions to the HESN national health system, three payment providers and QR-verifiable results (PHP, Lumen, MySQL).",
+        "LayeqPlus, Saudi Arabia (2024): built with the team a portal where companies organise employee health checks, with file import, online payment and appointments created in the lab system with no re-keying (Laravel, MySQL).",
         "Design-to-code automation (2023): a Python tool that pulls screens from the Figma API and scaffolds a React Native (Expo) project, turning manual app setup into a repeatable script.",
+        "DGTEC / IT-BAFA (2022 – 2023): joined as an intern and was retained as a freelancer; built an online store for enterprise servers and storage with quotations and a product configurator (Laravel, Livewire).",
         "Estateably, TestBox and Lumious (2022 – 2023): worked inside Estateably's team on its estate-administration platform, then on TestBox's website, and connected Stripe checkout to Lumious's automated pipeline.",
       ],
       links: [
@@ -708,9 +712,9 @@ export const en: Content = {
       ],
     },
     {
-      employer: "Trends Digital",
-      location: "Tunis, Tunisia · Engineering Capstone",
-      title: "Software Engineer",
+      employer: "Trends Company",
+      location: "Tunis, Tunisia",
+      title: "Software Engineering Intern (final-year project)",
       dates: "Dec 2023 – Jun 2024",
       points: [
         "Built RevoluAI, a multi-tenant AI content platform (text, image, video, voice) with team workspaces and Stripe subscriptions, used by real users (Laravel, Flask).",
@@ -734,7 +738,11 @@ export const en: Content = {
     { group: "Frontend and mobile", items: ["React", "Next.js", "Vue 3", "Inertia", "Tailwind CSS", "Three.js", "Flutter"] },
     {
       group: "Backend",
-      items: ["Node.js", "Fastify", "Express", "Laravel", "Python", "FastAPI", "Celery", "REST / OpenAPI", "WebSockets (Socket.io)", "Multi-tenant architecture"],
+      items: ["Node.js", "Fastify", "Express", "Laravel", "Python", "FastAPI", "Celery", "REST / OpenAPI", "WebSockets (Socket.io)"],
+    },
+    {
+      group: "Architecture and methods",
+      items: ["Multi-tenant SaaS", "API contracts", "Event and job queues", "Real-time systems", "Idempotent processing", "Role-based access", "Code review", "CI/CD with automatic rollback"],
     },
     { group: "Data", items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Snowflake", "Prisma", "SQLAlchemy", "Data quality checks", "Lineage"] },
     {
@@ -760,5 +768,7 @@ export const en: Content = {
     { name: "Arabic", level: "Native" },
     { name: "English", level: "C1" },
     { name: "French", level: "B2" },
+    { name: "Spanish", level: "A2" },
+    { name: "German", level: "A1" },
   ],
 };

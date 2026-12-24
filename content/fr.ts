@@ -15,7 +15,7 @@ export const fr: Content = {
     languageName: "Français",
     switchTo: "English version",
     downloadCv: "Télécharger le CV (PDF)",
-    downloadAiCv: "CV AI Engineer, en anglais (PDF)",
+    downloadAiCv: "CV Ingénieur IA (PDF)",
     contactMe: "Me contacter",
     sections: {
       work: "Projets sélectionnés",
@@ -43,20 +43,20 @@ export const fr: Content = {
       product: "Dans le produit",
     },
     contactLead:
-      "Ouvert aux postes d'ingénieur full-stack. L'e-mail est le moyen le plus rapide de me joindre.",
+      "Ouvert aux postes d'ingénieur full-stack et IA appliquée. L'e-mail est le moyen le plus rapide de me joindre.",
     footer: "Construit avec Next.js, généré statiquement.",
   },
   hero: {
     role: "Ingénieur full-stack · TypeScript, React, Node.js, Laravel, Python",
     summary: [
-      "Ingénieur full-stack avec plus de quatre ans d'expérience à concevoir et exploiter des logiciels en production pour la santé, le voyage, la finance et l'hôtellerie-restauration.",
-      "J'ai conçu l'architecture de RealSmile, la plateforme d'aligneurs utilisée par 3 000 médecins, et fondé BookNDish, un SaaS de restauration utilisé par plusieurs établissements. Je prends en charge les produits de bout en bout, de l'architecture et des paiements aux fonctionnalités IA, aux mises en production et à la supervision.",
+      "Ingénieur full-stack avec plus de 4 ans d'expérience dans la conception, le développement et l'exploitation de plateformes web et mobiles dans la santé, la finance, le voyage et la restauration, de l'architecture, la modélisation des données et la conception d'API aux interfaces, paiements, intégrations, déploiement cloud, sécurité et supervision.",
+      "Je transforme des besoins métier et des processus manuels lents en produits évolutifs. Ce travail a permis de porter une plateforme de santé à 3 000 médecins, d'atteindre 98 % d'exactitude des champs en extraction documentaire par IA, et de ramener une saisie manuelle d'une heure ou plus à quelques minutes.",
     ],
     focus: ["TypeScript", "React", "Node.js", "Laravel", "Python", "Flutter", "LLM", "DevOps"],
     now: {
       label: "En ce moment",
       items: [
-        "Lead Engineer & IT Team Lead chez Trends Digital, j'accompagne 3 développeurs",
+        "Ingénieur IA appliquée & Full-Stack chez Trends Company, j'accompagne 3 développeurs",
         "RealSmile : 3 000 médecins, 5 000 patients, près de 8 000 cas",
         "Fondateur de BookNDish, utilisé par plusieurs établissements",
         "Tunis, Tunisie · anglais C1 · français B2",
@@ -79,7 +79,7 @@ export const fr: Content = {
       ],
       name: "RealSmile",
       tagline: "Plateforme de traitement par aligneurs",
-      context: "Trends Digital",
+      context: "Trends Company",
       url: "https://realsmile.app",
       links: [
         { group: "Realsmile (administration)", label: "Google Play", url: "https://play.google.com/store/apps/details?id=fr.realsmileapp.app" },
@@ -100,7 +100,7 @@ export const fr: Content = {
         "Mises en production automatisées avec GitHub Actions : chaque changement est testé et vérifié par rapport à la base de données, puis déployé sur Google Cloud avec contrôles de santé et rollback automatique. Sauvegardes quotidiennes avec tests de restauration, alertes et journalisation centralisée.",
         "Exploitation : tableaux de bord Grafana et alertes Prometheus, durcissement des serveurs (pare-feu, fail2ban, limitation de débit).",
       ],
-      role: "Lead Engineer & IT Team Lead chez Trends Digital. Conception de l'architecture et développement de la plateforme.",
+      role: "Ingénieur IA appliquée & Full-Stack chez Trends Company. Conception de l'architecture et développement de la plateforme.",
       outcomes: [
         "Utilisée par 3 000 médecins en France, en Tunisie, au Maroc, en Algérie et dans d'autres pays européens.",
         "5 000 patients et près de 8 000 cas.",
@@ -127,6 +127,7 @@ export const fr: Content = {
       name: "BookNDish",
       tagline: "SaaS de gestion de restaurant",
       context: "Fondateur",
+      period: "2026 – Présent",
       url: "https://bookndish.com",
       stack: ["Laravel", "Vue 3", "Inertia", "PostgreSQL", "Redis", "WebSockets", "Docker"],
       summary:
@@ -168,7 +169,8 @@ export const fr: Content = {
       name: "Awraqo",
       tagline: "Traitement de factures par IA pour les cabinets comptables",
       links: [{ label: "Démo publique sur GitHub (données synthétiques)", url: "https://github.com/achrefbenmehrez/invoice-pipeline-demo" }],
-      context: "Projet personnel",
+      context: "Freelance",
+      period: "2026 – Présent",
       stack: ["FastAPI", "Celery", "PaddleOCR", "Next.js", "PostgreSQL", "Redis", "Docker"],
       summary:
         "Une plateforme multi-tenant qui lit les factures, les contrôle, rapproche les relevés bancaires et exporte des écritures prêtes à comptabiliser pour les cabinets comptables.",
@@ -202,7 +204,7 @@ export const fr: Content = {
       ],
       name: "SmileDiag",
       tagline: "SaaS de planification orthodontique 3D",
-      context: "Trends Digital · premier client : RealSmile",
+      context: "Trends Company · premier client : RealSmile",
       stack: ["Python", "FastAPI", "PyTorch", "Next.js", "Three.js", "PostgreSQL", "Docker"],
       summary:
         "Un studio de planification qui transforme un scan buccal brut en plan d'aligneurs prêt à fabriquer.",
@@ -214,7 +216,7 @@ export const fr: Content = {
         "Une édition de bureau Windows (PySide6, VTK).",
         "Le déploiement sur un serveur Linux avec Docker Compose (proxy HTTPS, API, workers CPU et GPU, planificateur, base de données), pare-feu, supervision par contrôles de santé et sauvegardes nocturnes hors site.",
       ],
-      role: "Lead Engineer & IT Team Lead chez Trends Digital. Développement du studio et de son déploiement.",
+      role: "Ingénieur IA appliquée & Full-Stack chez Trends Company. Développement du studio et de son déploiement.",
       outcomes: [
         "Les dentistes approuvent les plans sans quitter RealSmile.",
         "Le service se rétablit sans intervention manuelle.",
@@ -231,7 +233,7 @@ export const fr: Content = {
       slug: "umrahdeals",
       name: "UmrahDeals",
       tagline: "Automatisation des visas par IA et plateforme de voyages Omra",
-      context: "Trends Digital",
+      context: "Trends Company",
       stack: ["Next.js", "Node.js", "Prisma", "MySQL", "Puppeteer", "Socket.io", "OpenAI", "Flutter"],
       summary:
         "La plateforme que les agences de voyage utilisent pour vendre et gérer les voyages Omra, avec les démarches de visa automatisées.",
@@ -241,7 +243,7 @@ export const fr: Content = {
         "La plateforme des agences : forfaits avec séjours hôteliers à La Mecque et Médine, réservations avec paiement en ligne, attribution des chambres au lit près et documents de visa, avec réservation autonome par les voyageurs.",
         "L'automatisation des visas : la lecture des passeports par IA remplit les fiches voyageurs, et un agent Puppeteer avec une extension Chrome saisit contrats, accords hôteliers et forfaits dans le portail Nusuk avec suivi en direct.",
       ],
-      role: "Lead Engineer & IT Team Lead chez Trends Digital. Création de la plateforme.",
+      role: "Ingénieur IA appliquée & Full-Stack chez Trends Company. Création de la plateforme.",
       outcomes: ["La saisie d'un voyageur prend quelques minutes au lieu d'une heure ou plus.", "La saisie manuelle dans Nusuk remplacée par l'automatisation."],
       flow: [
         "L'IA lit le passeport",
@@ -254,7 +256,7 @@ export const fr: Content = {
       slug: "data360",
       name: "Data360",
       tagline: "Plateforme de qualité des données et de reporting en libre-service",
-      context: "Trends Digital · projet d'équipe",
+      context: "Trends Company",
       url: "https://datalab360.io",
       stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Snowflake", "Vercel", "GitLab CI/CD"],
       summary:
@@ -267,7 +269,7 @@ export const fr: Content = {
         "Un moteur de tâches avec reprises et planification idempotente pour les rafraîchissements, les contrôles qualité et l'envoi des rapports, exécuté dans un conteneur à mise à l'échelle automatique.",
         "Rôles Snowflake en lecture seule, alertes et suivi des coûts (FinOps) avec budgets ; pipelines GitLab CI/CD, et chaque push validé sur une base de données neuve avant la mise en ligne.",
       ],
-      role: "Lead Engineer & IT Team Lead chez Trends Digital. Développé au sein de l'équipe.",
+      role: "Ingénieur IA appliquée & Full-Stack chez Trends Company. Développé au sein de l'équipe.",
       outcomes: [
         "Les équipes métier publient rapports et tableaux de bord sans l'aide des ingénieurs.",
         "Chaque changement est traçable de la source au rapport, et réversible.",
@@ -288,7 +290,7 @@ export const fr: Content = {
       slug: "revoluai",
       name: "RevoluAI",
       tagline: "SaaS multi-tenant de contenu IA",
-      context: "Trends Digital · Projet de fin d'études",
+      context: "Trends Company · Stage",
       period: "Déc. 2023 – Juin 2024",
       stack: ["Laravel", "Flask", "OpenAI", "Claude", "Gemini", "Stripe", "Flutter"],
       summary:
@@ -299,7 +301,7 @@ export const fr: Content = {
         "Chatbots personnalisés : génération augmentée par récupération (RAG) sur les documents des utilisateurs, agents avec appel d'outils, conception des prompts et évaluation des réponses, sur les modèles OpenAI, Claude et Gemini.",
         "AiGraphy, une application Flutter de retouche photo par IA avec échange de visages, suppression d'arrière-plan et modération automatisée.",
       ],
-      role: "Software Engineer, projet de fin d'études chez Trends Digital. Développement de RevoluAI et d'AiGraphy.",
+      role: "Stagiaire en ingénierie logicielle chez Trends Company (projet de fin d'études). Développement de RevoluAI et d'AiGraphy.",
       outcomes: ["Utilisé par de vrais utilisateurs.", "Les chatbots répondent à partir des documents de chaque utilisateur."],
       flow: ["L'utilisateur dépose ses documents", "La recherche retrouve les passages utiles", "L'agent appelle des outils si besoin", "Le modèle répond", "Les réponses sont évaluées"],
     },
@@ -671,16 +673,16 @@ export const fr: Content = {
   },
   experience: [
     {
-      employer: "Trends Digital",
+      employer: "Trends Company",
       location: "Tunis, Tunisie",
-      title: "Lead Engineer & IT Team Lead",
+      title: "Ingénieur IA appliquée & Full-Stack",
       dates: "Août 2024 – Présent",
       points: [
         "Dirige l'équipe de développement de l'agence sur l'ensemble de son portefeuille clients : choix des stacks, architecture et contrats d'API, revue des pull requests et accompagnement de 3 développeurs.",
         "RealSmile : conception de l'architecture et développement de la plateforme d'aligneurs utilisée par 3 000 médecins en France, dans d'autres pays européens, en Tunisie, au Maroc et en Algérie, avec 5 000 patients et près de 8 000 cas ; 8 rôles, 3 langues, 5 devises et une application patient Flutter.",
         "UmrahDeals : automatisation du processus de visa, la saisie d'un voyageur passant d'une heure ou plus à quelques minutes, avec lecture des passeports par IA et un agent Puppeteer pour le portail saoudien Nusuk.",
         "SmileDiag : un studio de planification qui transforme un scan buccal brut en plan d'aligneurs prêt à fabriquer, avec segmentation neuronale des dents, séquencement automatique et analyse des collisions et de l'occlusion (Python, FastAPI, PyTorch, Three.js).",
-        "Data360 (projet d'équipe) : développé, au sein de l'équipe, un espace où les équipes métier connectent Salesforce, Odoo, Dynamics, Sage et Google Drive, contrôlent la qualité des données et publient modèles et rapports Snowflake sans l'aide des ingénieurs.",
+        "Data360 : développé avec l'équipe un espace où les équipes métier connectent Salesforce, Odoo, Dynamics, Sage et Google Drive, contrôlent la qualité des données et publient modèles et rapports Snowflake sans l'aide des ingénieurs.",
         "Responsable de la livraison, du cadrage à la production et à l'exploitation, avec tableaux de bord Grafana, alertes Prometheus, durcissement des serveurs et sauvegardes testées.",
         "Également livré la plateforme e-learning d'Oxfam sur l'égalité des genres, une plateforme de dossiers patients et de prise de rendez-vous pour la Clinique la Rose (Fastify, Prisma) et DataSafe, un service cloud de supervision des sauvegardes.",
       ],
@@ -688,19 +690,21 @@ export const fr: Content = {
     {
       employer: "Indépendant (Upwork et projets clients)",
       location: "À distance",
-      title: "Freelance Full-Stack Developer",
+      title: "Développeur Full-Stack Freelance",
       dates: "2022 – Présent",
       points: [
-        "Al Arab Labs, Arabie saoudite (2024) : développé avec l'équipe la plateforme de réservation d'analyses et le back-office laboratoire d'un réseau présent dans cinq villes, avec envoi automatique au système national de santé HESN, trois prestataires de paiement et des résultats vérifiables par QR code (PHP, Lumen, MySQL).",
+        "BookNDish, fondateur (2026 – Présent) : conçu et développé seul un SaaS multi-tenant pour restaurants en 9 langues, utilisé par plusieurs établissements, qui remplace menus papier, commandes par téléphone et caisse séparée (Laravel, Vue 3, PostgreSQL, Redis, WebSockets, Docker).",
+        "Awraqo (2026 – Présent) : développé seul une plateforme de traitement de factures par IA pour les cabinets comptables, avec 98 % d'exactitude des champs sur un benchmark de 46 pages et un temps de lecture réduit de 25–33 s à 5,5 s par page sur simple CPU (Python, FastAPI, PaddleOCR, Celery, PostgreSQL, Next.js).",
         "Finova (2026) : développé seul une plateforme de gestion pour les cabinets d'expertise comptable tunisiens : portail client, calendrier et déclarations fiscales, paie, clôture annuelle guidée et une application de numérisation Windows.",
+        "CONSTRUIX AI (2026) : développé seul un outil web qui contrôle les maquettes BIM IFC, avec score de qualité, visualiseur 3D des défauts, détection des conflits et un assistant IA optionnel.",
         "SkyWings (2025 – 2026) : conçu et livré seul, à partir des besoins du client, le site web et le back-office d'un centre de formation aéronautique : inscriptions, paiement des événements (Stripe, PayPal), présences et recrutement, en trois langues (PHP, CodeIgniter).",
         "Compta-Air (2025 – 2026) : créé seul une marketplace en trois langues où les entreprises engagent des experts-comptables vérifiés : chaque jalon validé par le client crédite le portefeuille de l'expert et émet une facture PDF signée (Laravel, Docker).",
         "CEO-IT (2025) : développé seul une plateforme pour un cabinet comptable virtuel, avec portail client, simulateur de salaire et assistant comptable IA.",
-        "LayeqPlus, Arabie saoudite (2024) : développé avec l'équipe un portail où les entreprises organisent les bilans de santé de leurs employés, avec import de fichiers, paiement en ligne et rendez-vous créés dans le système du laboratoire sans ressaisie (Laravel, MySQL).",
         "SaaS e-learning multi-organisations (2025) : mise en place et exploitation de l'infrastructure AWS d'une plateforme de quiz vendue aux écoles et universités : VPC, EC2 Auto Scaling, répartition de charge, Lambda, API Gateway, RDS, Aurora, DynamoDB, S3, CloudFront, SQS, IAM et CloudWatch.",
-        "CONSTRUIX AI (2026) : développé seul un outil web qui contrôle les maquettes BIM IFC, avec score de qualité, visualiseur 3D des défauts, détection des conflits et un assistant IA optionnel.",
-        "DGTEC / IT-BAFA (2022 – 2023) : arrivé comme stagiaire puis retenu en freelance ; développé une boutique en ligne de serveurs et de stockage d'entreprise avec devis et configurateur de produits (Laravel, Livewire).",
+        "Al Arab Labs, Arabie saoudite (2024) : développé avec l'équipe la plateforme de réservation d'analyses et le back-office laboratoire d'un réseau présent dans cinq villes, avec envoi automatique au système national de santé HESN, trois prestataires de paiement et des résultats vérifiables par QR code (PHP, Lumen, MySQL).",
+        "LayeqPlus, Arabie saoudite (2024) : développé avec l'équipe un portail où les entreprises organisent les bilans de santé de leurs employés, avec import de fichiers, paiement en ligne et rendez-vous créés dans le système du laboratoire sans ressaisie (Laravel, MySQL).",
         "Automatisation design-vers-code (2023) : un outil Python qui récupère les écrans via l'API Figma et génère un projet React Native (Expo), transformant la mise en place manuelle d'une application en script reproductible.",
+        "DGTEC / IT-BAFA (2022 – 2023) : arrivé comme stagiaire puis retenu en freelance ; développé une boutique en ligne de serveurs et de stockage d'entreprise avec devis et configurateur de produits (Laravel, Livewire).",
         "Estateably, TestBox et Lumious (2022 – 2023) : travaillé au sein de l'équipe d'Estateably sur sa plateforme d'administration de successions, puis sur le site de TestBox, et connecté le paiement Stripe au pipeline automatisé de Lumious.",
       ],
       links: [
@@ -711,9 +715,9 @@ export const fr: Content = {
       ],
     },
     {
-      employer: "Trends Digital",
-      location: "Tunis, Tunisie · Projet de fin d'études",
-      title: "Software Engineer",
+      employer: "Trends Company",
+      location: "Tunis, Tunisie",
+      title: "Stagiaire en ingénierie logicielle (projet de fin d'études)",
       dates: "Déc. 2023 – Juin 2024",
       points: [
         "Développé RevoluAI, une plateforme multi-tenant de contenu IA (texte, image, vidéo, voix) avec espaces d'équipe et abonnements Stripe, utilisée par de vrais utilisateurs (Laravel, Flask).",
@@ -724,7 +728,7 @@ export const fr: Content = {
     {
       employer: "Medianet et CNI (Centre National de l'Informatique)",
       location: "Tunis, Tunisie",
-      title: "Software Engineering Intern",
+      title: "Stagiaire en ingénierie logicielle",
       dates: "2021 – 2023",
       points: [
         "Medianet (2023) : développé un ERP interne qui donne aux managers un point unique pour planifier les projets et suivre la charge des équipes, synchronisé avec les données Odoo de l'entreprise (React, Node.js).",
@@ -737,7 +741,11 @@ export const fr: Content = {
     { group: "Frontend et mobile", items: ["React", "Next.js", "Vue 3", "Inertia", "Tailwind CSS", "Three.js", "Flutter"] },
     {
       group: "Backend",
-      items: ["Node.js", "Fastify", "Express", "Laravel", "Python", "FastAPI", "Celery", "REST / OpenAPI", "WebSockets (Socket.io)", "Architecture multi-tenant"],
+      items: ["Node.js", "Fastify", "Express", "Laravel", "Python", "FastAPI", "Celery", "REST / OpenAPI", "WebSockets (Socket.io)"],
+    },
+    {
+      group: "Architecture et méthodes",
+      items: ["SaaS multi-tenant", "Contrats d'API", "Files d'événements et de tâches", "Systèmes temps réel", "Traitements idempotents", "Gestion des rôles et accès", "Revue de code", "CI/CD avec retour arrière automatique"],
     },
     { group: "Données", items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Snowflake", "Prisma", "SQLAlchemy", "Contrôles de qualité des données", "Lignage"] },
     {
@@ -763,5 +771,7 @@ export const fr: Content = {
     { name: "Arabe", level: "Langue maternelle" },
     { name: "Anglais", level: "C1" },
     { name: "Français", level: "B2" },
+    { name: "Espagnol", level: "A2" },
+    { name: "Allemand", level: "A1" },
   ],
 };
