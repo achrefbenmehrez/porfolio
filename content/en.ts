@@ -159,6 +159,9 @@ export const en: Content = {
         { src: "/work/invoice-duplicate.webp", alt: "A scanned invoice flagged as a copy of another document, with the read fields boxed on the scan and uncertain fields marked Check.", width: 1300, height: 680, title: "Duplicate flagging", caption: "A document that looks like a copy of another is flagged before anyone approves it, and every field the reader is unsure of is marked for a check." },
         { src: "/work/invoice-entry.webp", alt: "Proposed journal entry for the invoice: purchases, deductible VAT and supplier accounts with debit and credit columns, marked as balanced.", width: 1176, height: 860, title: "Ready-to-post entries", caption: "Each invoice becomes a balanced journal entry on the client's accounts, ready for the accounting software." },
         { src: "/work/invoice-exports.webp", alt: "Exports screen: client and period selection, and buttons to download FEC, Sage 100, Cegid, Ciel, Odoo, CSV and a VAT summary.", width: 700, height: 570, title: "Exports", caption: "Approved documents export per client and period to the accounting software, without posting the same entry twice." },
+        {"src":"/work/awraqo-bank.webp","alt":"Bank screen: import a bank file, payments matched to documents, lines still to process and a balance check against the books (demo data).","width":1440,"height":900,"title":"Bank statement matching","caption":"Bank lines matched to documents; what is left unmatched is flagged (demo data)."},
+        {"src":"/work/awraqo-deadlines.webp","alt":"Tax deadlines for November 2026: monthly filings and withholding-tax certificates per client, with mark-as-done buttons.","width":1440,"height":900,"title":"Tax deadlines","caption":"Monthly filings and withholding-tax certificates, client by client."},
+        {"src":"/work/awraqo-exports.webp","alt":"Exports screen: accounting entries for a period, VAT summary, bank journal and withholding-tax certificates in the format imported by TEJ.","width":1440,"height":900,"title":"Exports and certificates","caption":"Entries, VAT summary and withholding-tax certificates ready for the accounting software and TEJ."},
       ],
       name: "Awraqo",
       tagline: "AI invoice processing for accounting firms",
@@ -339,8 +342,292 @@ export const en: Content = {
       outcomes: ["Experts are paid milestone by milestone, with a signed PDF invoice each time."],
       flow: ["Company posts a service request", "Verified experts send proposals", "Client signs off a milestone", "Expert's wallet is paid", "Signed PDF invoice issued"],
       images: [
-        { src: "/work/compta-air-missions.webp", alt: "Compta-Air missions page: filters by category, sub-category and skills, and mission cards with budget, experience level and number of proposals.", width: 1440, height: 900, caption: "Missions board: companies' requests with budget, level and proposals received." },
+        {"src":"/work/compta-air-home.webp","alt":"Compta-Air home page: find your accountant in minutes, with a search by category and a link to post a mission.","width":1440,"height":900,"caption":"Compta-Air home page."},
+        {"src":"/work/compta-air-jobs.webp","alt":"Missions page: filters by category, sub-category, skills and country, and mission cards with budget and proposals.","width":1440,"height":900,"title":"Missions board","caption":"Companies' missions with budget, level and proposals received."},
+        {"src":"/work/compta-air-services.webp","alt":"Services page: fixed-price accounting services offered by verified experts.","width":1440,"height":900,"title":"Services","caption":"Fixed-price services offered by verified experts."},
       ],
+    },
+    "finova": {
+      "slug": "finova",
+      "name": "Finova",
+      "tagline": "Practice management for accounting firms",
+      "context": "Freelance",
+      "period": "2026",
+      "stack": [],
+      "summary": "A practice-management platform for Tunisian accounting firms: client portal, tax calendar and filings, payroll, guided year-end and a Windows scanner app.",
+      "problem": "Tunisian accounting firms needed one place for their clients' documents, tax filings, payroll and year-end closing.",
+      "built": [
+        "A client portal where clients send their documents and follow their file.",
+        "A tax calendar and filings, client by client.",
+        "Payroll for the firm's clients.",
+        "A guided year-end closing.",
+        "A Windows scanner app that sends scanned documents straight to the platform."
+      ],
+      "role": "Built alone.",
+      "outcomes": [
+        "One platform from client documents to year-end closing."
+      ],
+      "flow": [
+        "Client sends documents",
+        "Firm checks and books them",
+        "Tax filings and payroll",
+        "Guided year-end closing"
+      ],
+      "images": [
+        {
+          "src": "/work/finova-dashboard.webp",
+          "alt": "Finova firm dashboard: decisions to take, overdue filings and the next 30 days of tax deadlines (demo data).",
+          "width": 1440,
+          "height": 900,
+          "caption": "The firm's dashboard: what is overdue, what to decide and the next tax deadlines (demo data)."
+        },
+        {
+          "src": "/work/finova-month.webp",
+          "alt": "Month view, client by client: documents, entries, filing and payment status for October 2026.",
+          "width": 1440,
+          "height": 900,
+          "title": "The month, client by client",
+          "caption": "Each client's month on one line: documents, entries, filing, payment."
+        },
+        {
+          "src": "/work/finova-declarations.webp",
+          "alt": "Tax filings screen: monthly filings and withholding-tax certificates per client, with a button to prepare October filings.",
+          "width": 1440,
+          "height": 900,
+          "title": "Tax calendar and filings",
+          "caption": "Monthly filings and withholding-tax certificates, prepared per client."
+        },
+        {
+          "src": "/work/finova-annual.webp",
+          "alt": "Year-end closing for a client: checks to pass, financial statements to generate and a final validation step.",
+          "width": 1440,
+          "height": 900,
+          "title": "Guided year-end",
+          "caption": "Year-end closing as a checklist: checks, statements, validation."
+        },
+        {
+          "src": "/work/finova-client-home.webp",
+          "alt": "Client portal home: balance to pay, documents in progress, file status and a progress tracker.",
+          "width": 1440,
+          "height": 900,
+          "title": "Client portal",
+          "caption": "What the client sees: what to send, what is in progress, where the file stands."
+        },
+        {
+          "src": "/work/finova-scanner.webp",
+          "alt": "Scanner page: install the Finova Scanner Windows app, connect it, scan a stack and pick the client.",
+          "width": 1440,
+          "height": 900,
+          "title": "Windows scanner app",
+          "caption": "Documents scanned at the firm land in the right client's file."
+        }
+      ]
+    },
+    "construix-ai": {
+      "slug": "construix-ai",
+      "name": "CONSTRUIX AI",
+      "tagline": "IFC building model quality control",
+      "context": "Freelance · prototype",
+      "period": "2026",
+      "stack": [],
+      "summary": "A browser tool that checks IFC building models, with a quality score, 3D defect viewer, clash detection and an optional AI assistant.",
+      "problem": "BIM teams need to find defects and clashes in IFC models before they reach the site.",
+      "built": [
+        "A quality score for each IFC model, broken down by check.",
+        "A 3D viewer that shows where each defect is.",
+        "Clash detection between two models, for example plumbing against structure.",
+        "An optional AI assistant."
+      ],
+      "role": "Built alone (prototype).",
+      "outcomes": [
+        "A working prototype in the browser."
+      ],
+      "flow": [
+        "Upload an IFC model",
+        "Quality checks and score",
+        "Defects shown in 3D",
+        "Clash detection between models"
+      ],
+      "images": [
+        {
+          "src": "/work/construix-quality.webp",
+          "alt": "Model overview: quality score 80.9 out of 100 with completeness, consistency, geometry, metadata and standards bars, and a list of anomalies.",
+          "width": 1425,
+          "height": 900,
+          "caption": "Quality score for a public sample model, with each anomaly listed."
+        },
+        {
+          "src": "/work/construix-viewer.webp",
+          "alt": "3D viewer: the building model in grey with defective walls listed and their properties shown on the right.",
+          "width": 1440,
+          "height": 900,
+          "title": "3D defect viewer",
+          "caption": "Each defect is found in the 3D model, with the element's properties."
+        },
+        {
+          "src": "/work/construix-clashes.webp",
+          "alt": "Clash detection between an HVAC model and a structure model: 3 clashes listed by element pair.",
+          "width": 929,
+          "height": 861,
+          "title": "Clash detection",
+          "caption": "Two models checked against each other, clashes listed by element pair."
+        },
+        {
+          "src": "/work/construix-requirements.webp",
+          "alt": "Requirements screen: fire-safety properties checked against an IDS requirements file, with failing walls listed.",
+          "width": 1440,
+          "height": 900,
+          "title": "Requirement checks",
+          "caption": "Models checked against a requirements file, with every failing element listed."
+        }
+      ]
+    },
+    "al-arab-labs": {
+      "slug": "al-arab-labs",
+      "name": "Al Arab Labs",
+      "tagline": "Lab test booking platform and laboratory back office",
+      "context": "Freelance · team project",
+      "period": "2024",
+      "url": "https://saleim.co",
+      "stack": [
+        "PHP",
+        "Lumen",
+        "MySQL"
+      ],
+      "summary": "The lab test booking platform and laboratory back office of a network in five cities in Saudi Arabia.",
+      "problem": "A laboratory network in five cities needed online booking, payments and results connected to the national health system.",
+      "built": [
+        "The booking platform patients use and the laboratory back office.",
+        "Automatic submissions to the HESN national health system.",
+        "Three payment providers.",
+        "Results that can be verified by QR code."
+      ],
+      "role": "Built with the team.",
+      "outcomes": [
+        "Submissions to HESN are automatic.",
+        "Results can be verified by QR code."
+      ],
+      "flow": [
+        "Patient books a test online",
+        "Pays with one of three providers",
+        "Lab processes the sample",
+        "Result sent to HESN",
+        "QR-verifiable result"
+      ],
+      "images": [
+        {
+          "src": "/work/al-arab-labs-home.webp",
+          "alt": "Al Arab Labs website home page in Arabic, with a lab test banner and service categories.",
+          "width": 1440,
+          "height": 900,
+          "caption": "Al Arab Labs public website, home page."
+        },
+        {
+          "src": "/work/al-arab-labs-phone.webp",
+          "alt": "Al Arab Labs home page on a phone, in Arabic.",
+          "width": 780,
+          "height": 1688,
+          "title": "On mobile",
+          "caption": "The booking site on a phone, in Arabic."
+        }
+      ]
+    },
+    "ceo-it": {
+      "slug": "ceo-it",
+      "name": "CEO-IT",
+      "tagline": "Virtual accounting firm platform",
+      "context": "Freelance",
+      "period": "2025",
+      "stack": [],
+      "summary": "A platform for a virtual accounting firm, with a client portal, salary simulator and AI accounting assistant.",
+      "problem": "A virtual accounting firm needed to serve its clients entirely online.",
+      "built": [
+        "A client portal for monthly uploads, official documents, reminders and messages.",
+        "A salary simulator, gross to net and net to gross.",
+        "An AI accounting assistant.",
+        "The firm's back office: projects, tasks, clients and shared files."
+      ],
+      "role": "Built alone.",
+      "outcomes": [
+        "Clients send documents and follow their file online."
+      ],
+      "images": [
+        {
+          "src": "/work/ceo-it-client-portal.webp",
+          "alt": "Client portal: monthly status with documents, official documents and alerts, recent reminders and the monthly upload form (test data).",
+          "width": 1440,
+          "height": 900,
+          "caption": "The client portal: documents, alerts and the monthly upload (test data)."
+        },
+        {
+          "src": "/work/ceo-it-calculator.webp",
+          "alt": "Salary simulator: gross monthly salary of 2,500 TND with family situation, and the resulting social contributions, tax and net salary.",
+          "width": 1440,
+          "height": 900,
+          "title": "Salary simulator",
+          "caption": "Gross to net with family situation, contributions and tax."
+        },
+        {
+          "src": "/work/ceo-it-home.webp",
+          "alt": "CEO-IT home page: Votre cabinet de comptabilité virtuel à portée de clic, with buttons to join, chat with the AI expert and access TEJ.",
+          "width": 1440,
+          "height": 900,
+          "title": "Public site",
+          "caption": "The firm's public site, with the AI expert one click away."
+        }
+      ]
+    },
+    "layeqplus": {
+      "slug": "layeqplus",
+      "name": "LayeqPlus",
+      "tagline": "Employee health-check portal",
+      "context": "Freelance · team project",
+      "period": "2024",
+      "stack": [
+        "Laravel",
+        "MySQL"
+      ],
+      "summary": "A portal where companies in Saudi Arabia organise health checks for their employees.",
+      "problem": "Companies had to re-key employee lists and appointments into the laboratory's system.",
+      "built": [
+        "Employee file import for each company.",
+        "Online payment.",
+        "Appointments created in the laboratory system with no re-keying."
+      ],
+      "role": "Built with the team.",
+      "outcomes": [
+        "Appointments are created in the lab system with no re-keying."
+      ],
+      "flow": [
+        "Company imports its employee file",
+        "Pays online",
+        "Appointments created in the lab system"
+      ],
+      "images": [
+        {
+          "src": "/work/layeqplus-home.webp",
+          "alt": "LayeqPlus website home page in Arabic: periodic health checks for employees.",
+          "width": 1440,
+          "height": 900,
+          "caption": "LayeqPlus public website, home page."
+        },
+        {
+          "src": "/work/layeqplus-services.webp",
+          "alt": "Services section: required government checks, periodic employee checks and pre-employment tests.",
+          "width": 1440,
+          "height": 900,
+          "title": "Services",
+          "caption": "Government, periodic and pre-employment checks for companies."
+        },
+        {
+          "src": "/work/layeqplus-sectors.webp",
+          "alt": "Sectors section: petrochemicals, commercial transport and food delivery, among others.",
+          "width": 1440,
+          "height": 900,
+          "title": "Sectors",
+          "caption": "Packages organised by industry."
+        }
+      ]
     },
     dgtec: {
       slug: "dgtec",
@@ -374,6 +661,8 @@ export const en: Content = {
           height: 644,
           caption: "IT-BAFA company website (WordPress).",
         },
+        {"src":"/work/dgtec-catalogue.webp","alt":"Store catalogue: storage categories, filters and NAS products with prices in TND.","width":1440,"height":900,"title":"Catalogue","caption":"Catalogue search across storage, components and services."},
+        {"src":"/work/dgtec-nas.webp","alt":"NAS servers page: filters by brand and format, and NAS products from QNAP, Synology and others.","width":1440,"height":900,"title":"NAS range","caption":"NAS servers filtered by brand, format and capacity."},
       ],
     },
   },

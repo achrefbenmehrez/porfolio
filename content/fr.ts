@@ -161,6 +161,9 @@ export const fr: Content = {
         { src: "/work/invoice-duplicate.webp", alt: "Une facture scannée signalée comme copie d'un autre document, avec les champs lus encadrés sur le scan et les champs incertains marqués « Check ».", width: 1300, height: 680, title: "Détection des doublons", caption: "Un document qui ressemble à la copie d'un autre est signalé avant toute validation, et chaque champ incertain est marqué à vérifier." },
         { src: "/work/invoice-entry.webp", alt: "Écriture proposée pour la facture : comptes d'achats, de TVA déductible et fournisseur, colonnes débit et crédit, écriture équilibrée.", width: 1176, height: 860, title: "Écritures prêtes à comptabiliser", caption: "Chaque facture devient une écriture équilibrée sur les comptes du client, prête pour le logiciel comptable." },
         { src: "/work/invoice-exports.webp", alt: "Écran d'export : choix du client et de la période, boutons de téléchargement FEC, Sage 100, Cegid, Ciel, Odoo, CSV et récapitulatif de TVA.", width: 700, height: 570, title: "Exports", caption: "Les documents validés s'exportent par client et par période vers le logiciel comptable, sans jamais comptabiliser deux fois la même écriture." },
+        {"src":"/work/awraqo-bank.webp","alt":"Écran Banque : import du relevé, paiements rapprochés des pièces, lignes à traiter et contrôle du solde par rapport aux livres (données de démonstration).","width":1440,"height":900,"title":"Rapprochement bancaire","caption":"Les lignes bancaires rapprochées des pièces ; ce qui reste est signalé (données de démonstration)."},
+        {"src":"/work/awraqo-deadlines.webp","alt":"Échéances fiscales de novembre 2026 : déclarations mensuelles et certificats de retenue à la source par client, avec boutons « Marquer fait ».","width":1440,"height":900,"title":"Échéances fiscales","caption":"Déclarations mensuelles et certificats de retenue à la source, client par client."},
+        {"src":"/work/awraqo-exports.webp","alt":"Écran Exports : écritures d'une période, récapitulatif TVA, journal de banque et certificats de retenue à la source au format importé par TEJ.","width":1440,"height":900,"title":"Exports et certificats","caption":"Écritures, récapitulatif TVA et certificats de retenue prêts pour le logiciel comptable et TEJ."},
       ],
       name: "Awraqo",
       tagline: "Traitement de factures par IA pour les cabinets comptables",
@@ -341,8 +344,292 @@ export const fr: Content = {
       outcomes: ["Les experts sont payés jalon par jalon, avec une facture PDF signée à chaque fois."],
       flow: ["L'entreprise publie une demande", "Les experts vérifiés envoient des propositions", "Le client valide un jalon", "Le portefeuille de l'expert est crédité", "Une facture PDF signée est émise"],
       images: [
-        { src: "/work/compta-air-missions.webp", alt: "Page des missions Compta-Air : filtres par catégorie, sous-catégorie et compétences, et fiches de mission avec budget, niveau d'expérience et nombre de propositions.", width: 1440, height: 900, caption: "Tableau des missions : les demandes des entreprises avec budget, niveau et propositions reçues." },
+        {"src":"/work/compta-air-home.webp","alt":"Page d'accueil Compta-Air : trouvez votre expert-comptable en quelques minutes, avec recherche par catégorie et lien pour publier une mission.","width":1440,"height":900,"caption":"Page d'accueil de Compta-Air."},
+        {"src":"/work/compta-air-jobs.webp","alt":"Page Missions : filtres par catégorie, sous-catégorie, compétences et pays, et fiches de mission avec budget et propositions.","width":1440,"height":900,"title":"Tableau des missions","caption":"Les missions des entreprises avec budget, niveau et propositions reçues."},
+        {"src":"/work/compta-air-services.webp","alt":"Page Prestations : prestations comptables à prix fixe proposées par des experts vérifiés.","width":1440,"height":900,"title":"Prestations","caption":"Des prestations à prix fixe proposées par des experts vérifiés."},
       ],
+    },
+    "finova": {
+      "slug": "finova",
+      "name": "Finova",
+      "tagline": "Gestion de cabinet pour experts-comptables",
+      "context": "Freelance",
+      "period": "2026",
+      "stack": [],
+      "summary": "Une plateforme de gestion pour les cabinets d'expertise comptable tunisiens : portail client, calendrier et déclarations fiscales, paie, clôture annuelle guidée et une application de numérisation Windows.",
+      "problem": "Les cabinets comptables tunisiens avaient besoin d'un seul outil pour les pièces de leurs clients, les déclarations, la paie et la clôture annuelle.",
+      "built": [
+        "Un portail où les clients envoient leurs pièces et suivent leur dossier.",
+        "Un calendrier fiscal et les déclarations, client par client.",
+        "La paie des clients du cabinet.",
+        "Une clôture annuelle guidée.",
+        "Une application de numérisation Windows qui envoie les pièces scannées directement dans la plateforme."
+      ],
+      "role": "Développé seul.",
+      "outcomes": [
+        "Une seule plateforme, des pièces du client à la clôture annuelle."
+      ],
+      "flow": [
+        "Le client envoie ses pièces",
+        "Le cabinet les contrôle et les comptabilise",
+        "Déclarations et paie",
+        "Clôture annuelle guidée"
+      ],
+      "images": [
+        {
+          "src": "/work/finova-dashboard.webp",
+          "alt": "Tableau de bord du cabinet Finova : décisions à prendre, déclarations en retard et échéances fiscales des 30 prochains jours (données de démonstration).",
+          "width": 1440,
+          "height": 900,
+          "caption": "Le tableau de bord du cabinet : retards, décisions et prochaines échéances (données de démonstration)."
+        },
+        {
+          "src": "/work/finova-month.webp",
+          "alt": "Vue du mois, client par client : pièces, écritures, déclaration et paiement pour octobre 2026.",
+          "width": 1440,
+          "height": 900,
+          "title": "Le mois, client par client",
+          "caption": "Le mois de chaque client sur une ligne : pièces, écritures, déclaration, paiement."
+        },
+        {
+          "src": "/work/finova-declarations.webp",
+          "alt": "Déclarations fiscales : déclarations mensuelles et certificats de retenue à la source par client, avec un bouton pour préparer les déclarations d'octobre.",
+          "width": 1440,
+          "height": 900,
+          "title": "Calendrier et déclarations",
+          "caption": "Déclarations mensuelles et certificats de retenue à la source, préparés par client."
+        },
+        {
+          "src": "/work/finova-annual.webp",
+          "alt": "Clôture de l'exercice d'un client : contrôles à passer, états financiers à générer et validation finale.",
+          "width": 1440,
+          "height": 900,
+          "title": "Clôture annuelle guidée",
+          "caption": "La clôture comme une liste : contrôles, états financiers, validation."
+        },
+        {
+          "src": "/work/finova-client-home.webp",
+          "alt": "Accueil du portail client : solde à payer, documents en cours, statut du dossier et suivi d'avancement.",
+          "width": 1440,
+          "height": 900,
+          "title": "Portail client",
+          "caption": "Ce que voit le client : quoi envoyer, ce qui est en cours, où en est le dossier."
+        },
+        {
+          "src": "/work/finova-scanner.webp",
+          "alt": "Page Scanner : installer l'application Windows Finova Scanner, la connecter, numériser une pile et choisir le client.",
+          "width": 1440,
+          "height": 900,
+          "title": "Application de numérisation",
+          "caption": "Les pièces scannées au cabinet arrivent dans le bon dossier client."
+        }
+      ]
+    },
+    "construix-ai": {
+      "slug": "construix-ai",
+      "name": "CONSTRUIX AI",
+      "tagline": "Contrôle qualité des maquettes BIM IFC",
+      "context": "Freelance · prototype",
+      "period": "2026",
+      "stack": [],
+      "summary": "Un outil web qui contrôle les maquettes BIM IFC, avec score de qualité, visualiseur 3D des défauts, détection des conflits et un assistant IA optionnel.",
+      "problem": "Les équipes BIM doivent repérer défauts et conflits dans les maquettes IFC avant qu'ils n'arrivent sur le chantier.",
+      "built": [
+        "Un score de qualité pour chaque maquette IFC, détaillé par contrôle.",
+        "Un visualiseur 3D qui montre où se trouve chaque défaut.",
+        "La détection des conflits entre deux maquettes, par exemple fluides contre structure.",
+        "Un assistant IA optionnel."
+      ],
+      "role": "Développé seul (prototype).",
+      "outcomes": [
+        "Un prototype fonctionnel dans le navigateur."
+      ],
+      "flow": [
+        "Import d'une maquette IFC",
+        "Contrôles et score de qualité",
+        "Défauts affichés en 3D",
+        "Détection des conflits entre maquettes"
+      ],
+      "images": [
+        {
+          "src": "/work/construix-quality.webp",
+          "alt": "Vue d'ensemble de la maquette : score de qualité de 80,9 sur 100 avec complétude, cohérence, géométrie, métadonnées et normes, et la liste des anomalies.",
+          "width": 1425,
+          "height": 900,
+          "caption": "Score de qualité d'une maquette d'exemple publique, avec chaque anomalie listée."
+        },
+        {
+          "src": "/work/construix-viewer.webp",
+          "alt": "Visualiseur 3D : le bâtiment en gris, les murs défectueux listés et leurs propriétés à droite.",
+          "width": 1440,
+          "height": 900,
+          "title": "Visualiseur 3D des défauts",
+          "caption": "Chaque défaut retrouvé dans la maquette 3D, avec les propriétés de l'élément."
+        },
+        {
+          "src": "/work/construix-clashes.webp",
+          "alt": "Détection des conflits entre une maquette CVC et une maquette structure : 3 conflits listés par paire d'éléments.",
+          "width": 929,
+          "height": 861,
+          "title": "Détection des conflits",
+          "caption": "Deux maquettes confrontées, conflits listés par paire d'éléments."
+        },
+        {
+          "src": "/work/construix-requirements.webp",
+          "alt": "Exigences : propriétés de sécurité incendie vérifiées par rapport à un fichier d'exigences IDS, avec les murs non conformes listés.",
+          "width": 1440,
+          "height": 900,
+          "title": "Contrôle des exigences",
+          "caption": "Maquettes vérifiées par rapport à un fichier d'exigences, chaque élément non conforme listé."
+        }
+      ]
+    },
+    "al-arab-labs": {
+      "slug": "al-arab-labs",
+      "name": "Al Arab Labs",
+      "tagline": "Réservation d'analyses et back-office laboratoire",
+      "context": "Freelance · projet d'équipe",
+      "period": "2024",
+      "url": "https://saleim.co",
+      "stack": [
+        "PHP",
+        "Lumen",
+        "MySQL"
+      ],
+      "summary": "La plateforme de réservation d'analyses et le back-office laboratoire d'un réseau présent dans cinq villes d'Arabie saoudite.",
+      "problem": "Un réseau de laboratoires dans cinq villes avait besoin de réservation en ligne, de paiements et de résultats reliés au système national de santé.",
+      "built": [
+        "La plateforme de réservation pour les patients et le back-office du laboratoire.",
+        "L'envoi automatique au système national de santé HESN.",
+        "Trois prestataires de paiement.",
+        "Des résultats vérifiables par QR code."
+      ],
+      "role": "Développé avec l'équipe.",
+      "outcomes": [
+        "Les envois au HESN sont automatiques.",
+        "Les résultats sont vérifiables par QR code."
+      ],
+      "flow": [
+        "Le patient réserve une analyse en ligne",
+        "Il paie via l'un des trois prestataires",
+        "Le laboratoire traite l'échantillon",
+        "Résultat envoyé au HESN",
+        "Résultat vérifiable par QR code"
+      ],
+      "images": [
+        {
+          "src": "/work/al-arab-labs-home.webp",
+          "alt": "Page d'accueil du site Al Arab Labs en arabe, avec une bannière d'analyses et les catégories de services.",
+          "width": 1440,
+          "height": 900,
+          "caption": "Site public d'Al Arab Labs, page d'accueil."
+        },
+        {
+          "src": "/work/al-arab-labs-phone.webp",
+          "alt": "Page d'accueil d'Al Arab Labs sur téléphone, en arabe.",
+          "width": 780,
+          "height": 1688,
+          "title": "Sur mobile",
+          "caption": "Le site de réservation sur téléphone, en arabe."
+        }
+      ]
+    },
+    "ceo-it": {
+      "slug": "ceo-it",
+      "name": "CEO-IT",
+      "tagline": "Plateforme de cabinet comptable virtuel",
+      "context": "Freelance",
+      "period": "2025",
+      "stack": [],
+      "summary": "Une plateforme pour un cabinet comptable virtuel, avec portail client, simulateur de salaire et assistant comptable IA.",
+      "problem": "Un cabinet comptable virtuel avait besoin de servir ses clients entièrement en ligne.",
+      "built": [
+        "Un portail client pour les envois mensuels, les documents officiels, les rappels et les messages.",
+        "Un simulateur de salaire, du brut au net et du net au brut.",
+        "Un assistant comptable IA.",
+        "Le back-office du cabinet : projets, tâches, clients et fichiers partagés."
+      ],
+      "role": "Développé seul.",
+      "outcomes": [
+        "Les clients envoient leurs pièces et suivent leur dossier en ligne."
+      ],
+      "images": [
+        {
+          "src": "/work/ceo-it-client-portal.webp",
+          "alt": "Portail client : statut du mois avec documents, documents officiels et alertes, rappels récents et formulaire d'envoi mensuel (données de test).",
+          "width": 1440,
+          "height": 900,
+          "caption": "Le portail client : documents, alertes et envoi mensuel (données de test)."
+        },
+        {
+          "src": "/work/ceo-it-calculator.webp",
+          "alt": "Simulateur de salaire : salaire brut mensuel de 2 500 TND avec situation familiale, et cotisations, impôt et salaire net calculés.",
+          "width": 1440,
+          "height": 900,
+          "title": "Simulateur de salaire",
+          "caption": "Du brut au net avec situation familiale, cotisations et impôt."
+        },
+        {
+          "src": "/work/ceo-it-home.webp",
+          "alt": "Page d'accueil CEO-IT : Votre cabinet de comptabilité virtuel à portée de clic, avec boutons pour rejoindre, discuter avec l'expert IA et accéder à TEJ.",
+          "width": 1440,
+          "height": 900,
+          "title": "Site public",
+          "caption": "Le site du cabinet, avec l'expert IA à un clic."
+        }
+      ]
+    },
+    "layeqplus": {
+      "slug": "layeqplus",
+      "name": "LayeqPlus",
+      "tagline": "Portail de bilans de santé des employés",
+      "context": "Freelance · projet d'équipe",
+      "period": "2024",
+      "stack": [
+        "Laravel",
+        "MySQL"
+      ],
+      "summary": "Un portail où les entreprises d'Arabie saoudite organisent les bilans de santé de leurs employés.",
+      "problem": "Les entreprises devaient ressaisir leurs listes d'employés et les rendez-vous dans le système du laboratoire.",
+      "built": [
+        "L'import du fichier des employés de chaque entreprise.",
+        "Le paiement en ligne.",
+        "Des rendez-vous créés dans le système du laboratoire sans ressaisie."
+      ],
+      "role": "Développé avec l'équipe.",
+      "outcomes": [
+        "Les rendez-vous sont créés dans le système du laboratoire sans ressaisie."
+      ],
+      "flow": [
+        "L'entreprise importe son fichier d'employés",
+        "Elle paie en ligne",
+        "Rendez-vous créés dans le système du laboratoire"
+      ],
+      "images": [
+        {
+          "src": "/work/layeqplus-home.webp",
+          "alt": "Page d'accueil du site LayeqPlus en arabe : bilans de santé périodiques pour les employés.",
+          "width": 1440,
+          "height": 900,
+          "caption": "Site public de LayeqPlus, page d'accueil."
+        },
+        {
+          "src": "/work/layeqplus-services.webp",
+          "alt": "Section services : contrôles gouvernementaux obligatoires, bilans périodiques et tests avant embauche.",
+          "width": 1440,
+          "height": 900,
+          "title": "Services",
+          "caption": "Contrôles gouvernementaux, bilans périodiques et tests avant embauche."
+        },
+        {
+          "src": "/work/layeqplus-sectors.webp",
+          "alt": "Section secteurs : pétrochimie, transport commercial et livraison de repas, entre autres.",
+          "width": 1440,
+          "height": 900,
+          "title": "Secteurs",
+          "caption": "Des offres organisées par secteur d'activité."
+        }
+      ]
     },
     dgtec: {
       slug: "dgtec",
@@ -377,6 +664,8 @@ export const fr: Content = {
           height: 644,
           caption: "Site vitrine d'IT-BAFA (WordPress).",
         },
+        {"src":"/work/dgtec-catalogue.webp","alt":"Catalogue de la boutique : catégories de stockage, filtres et produits NAS avec prix en TND.","width":1440,"height":900,"title":"Catalogue","caption":"Recherche dans le catalogue : stockage, composants et services."},
+        {"src":"/work/dgtec-nas.webp","alt":"Page serveurs NAS : filtres par marque et format, et produits NAS QNAP, Synology et autres.","width":1440,"height":900,"title":"Gamme NAS","caption":"Serveurs NAS filtrés par marque, format et capacité."},
       ],
     },
   },

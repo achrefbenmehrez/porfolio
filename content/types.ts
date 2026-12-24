@@ -5,12 +5,17 @@ export const caseSlugs = [
   "realsmile",
   "bookndish",
   "smilediag",
-  "data360",
   "invoice-processing",
+  "data360",
   "umrahdeals",
+  "finova",
+  "construix-ai",
+  "al-arab-labs",
   "revoluai",
   "skywings",
   "compta-air",
+  "ceo-it",
+  "layeqplus",
   "dgtec",
 ] as const;
 export type CaseSlug = (typeof caseSlugs)[number];

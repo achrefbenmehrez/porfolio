@@ -154,7 +154,7 @@ function FeaturedWork({ lang, t, slug }: WorkProps) {
           </div>
           <div className="space-y-2 lg:pt-1.5">
             <p className="font-medium">{c.outcomes[0]}</p>
-            <p className="font-mono text-xs leading-relaxed text-muted">{c.stack.slice(0, 5).join(" · ")}</p>
+            {c.stack.length > 0 && <p className="font-mono text-xs leading-relaxed text-muted">{c.stack.slice(0, 5).join(" · ")}</p>}
             <p className="inline-flex items-center gap-1.5 pt-1 text-sm font-semibold text-signal">
               {t.ui.readCase}
               <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">
@@ -200,7 +200,7 @@ function WorkTile({ lang, t, slug }: WorkProps) {
         <p className="mt-0.5 font-semibold text-muted">{c.tagline}</p>
         <p className="mt-3 max-w-[56ch] leading-relaxed text-muted">{c.summary}</p>
         <p className="mt-3 font-medium">{c.outcomes[0]}</p>
-        <p className="mt-2 font-mono text-xs leading-relaxed text-muted">{c.stack.slice(0, 5).join(" · ")}</p>
+        {c.stack.length > 0 && <p className="mt-2 font-mono text-xs leading-relaxed text-muted">{c.stack.slice(0, 5).join(" · ")}</p>}
       </a>
     </li>
   );

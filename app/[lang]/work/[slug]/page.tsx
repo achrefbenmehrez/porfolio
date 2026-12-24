@@ -69,10 +69,12 @@ export default async function CaseStudyPage({ params }: Props) {
             <dt className="text-muted">{L.role}</dt>
             <dd className="mt-0.5 font-medium">{c.role}</dd>
           </div>
-          <div>
+          {c.stack.length > 0 && (
+            <div>
             <dt className="text-muted">{L.stack}</dt>
             <dd className="mt-1 font-mono text-xs leading-relaxed">{c.stack.join(" · ")}</dd>
           </div>
+          )}
           {c.url && (
             <div>
               <dt className="text-muted">{L.visit}</dt>
